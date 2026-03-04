@@ -73,13 +73,9 @@ class NetworkMonitor:
             all_procs = [proc] + proc.children(recursive=True)
             for p in all_procs:
                 try:
-<<<<<<< HEAD
                     # В актуальных версиях psutil у процесса нет net_connections(),
                     # используется метод connections(kind="tcp").
                     for conn in p.connections(kind="tcp"):
-=======
-                    for conn in p.net_connections(kind="tcp"):
->>>>>>> b6a802c4fc621edffd009c7b4ae92fb9670b8803
                         if conn.status != psutil.CONN_ESTABLISHED:
                             continue
                         raddr = conn.raddr
