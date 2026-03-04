@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# IDE и служебные файлы
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Логи и отчёты
+*.log
+mining_report_*.csv
+
