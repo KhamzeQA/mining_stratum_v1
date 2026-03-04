@@ -1,0 +1,1391 @@
+2026-02-25 16:57:59 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:02:08 [INFO] __main__: Остановка по запросу пользователя.
+2026-02-25 17:23:24 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:23:24 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:23:24 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:23:54 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:23:55 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:23:55 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:23:57 [INFO] __main__: Остановка по запросу пользователя.
+2026-02-25 17:26:40 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:26:40 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:26:40 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:26:42 [INFO] __main__: Остановка по запросу пользователя.
+2026-02-25 17:26:47 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:26:47 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:26:47 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:26:50 [INFO] __main__: Остановка по запросу пользователя.
+2026-02-25 17:27:37 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:27:37 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:27:37 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:28:07 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:28:07 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:28:07 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:28:37 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:28:37 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    return subprocess.Popen(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:28:37 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:29:07 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:29:09 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    cmd = [exe_abs] + args
+               ^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:29:09 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:29:39 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:29:39 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    cmd = [exe_abs] + args
+               ^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:29:39 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:29:48 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:29:48 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: Майнер не найден: C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\t-rex\t-rex.exe
+Убедись, что запускаешь из папки проекта и в config.yaml указан верный путь к T_REX.
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 147, in start_miner
+    raise FileNotFoundError(
+FileNotFoundError: Майнер не найден: C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\t-rex\t-rex.exe
+Убедись, что запускаешь из папки проекта и в config.yaml указан верный путь к T_REX.
+2026-02-25 17:29:48 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:29:51 [INFO] __main__: Остановка по запросу пользователя.
+2026-02-25 17:30:09 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:30:10 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    cmd = [exe_abs] + args
+               ^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:30:10 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:30:40 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:30:40 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+    process = start_miner(pool, cfg.miner_paths, capture_output=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+    cmd = [exe_abs] + args
+               ^^^^^^^^^^^
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:30:40 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:31:10 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:31:10 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:31:10 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:31:40 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:31:40 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:31:40 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:32:10 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:32:11 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:32:11 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:32:41 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:32:41 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:32:41 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:33:11 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:33:11 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:33:11 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:33:41 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:33:41 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:33:41 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:34:11 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:34:12 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:34:12 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:34:42 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:34:42 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:34:42 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:35:12 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:35:12 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:35:12 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:35:42 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:35:42 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:35:42 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:36:12 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:36:13 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:36:13 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:36:43 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:36:43 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:36:43 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:37:13 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:37:13 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:37:13 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:37:43 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:37:44 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:37:44 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:38:14 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:38:14 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:38:14 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:38:44 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:38:44 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:38:44 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:39:14 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:39:14 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:39:14 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:39:44 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:39:44 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:39:44 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:40:14 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:40:15 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:40:15 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:40:45 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:40:45 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:40:45 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:41:15 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:41:15 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:41:15 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:41:45 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:41:46 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:41:46 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:42:16 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:42:16 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:42:16 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:42:46 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:42:46 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:42:46 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:43:16 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:43:16 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:43:17 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:43:47 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:43:47 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:43:47 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:44:17 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:44:17 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:44:17 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:44:23 [INFO] === DRY-RUN режим: майнеры не будут запущены ===
+2026-02-25 17:44:23 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 30 мин | Cooldown: 1 мин | Пулов: 2
+2026-02-25 17:44:23 [INFO] ============================================================
+2026-02-25 17:44:23 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-02-25 17:44:23 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-02-25 17:44:23 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-02-25 17:44:23 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=
+2026-02-25 17:44:23 [INFO] [DRY-RUN] Имитируем сессию 1800 сек.
+2026-02-25 17:44:28 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=5.0
+2026-02-25 17:44:28 [INFO] Cooldown 60 сек…
+2026-02-25 17:44:47 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:44:47 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:44:47 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:45:17 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:45:18 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:45:18 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:45:28 [INFO] ============================================================
+2026-02-25 17:45:28 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-02-25 17:45:28 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-02-25 17:45:28 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-02-25 17:45:28 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-02-25 17:45:28 [INFO] [DRY-RUN] Имитируем сессию 1800 сек.
+2026-02-25 17:45:33 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=5.0
+2026-02-25 17:45:33 [INFO] Cooldown 60 сек…
+2026-02-25 17:45:48 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:45:48 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:45:48 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:46:18 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:46:18 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:46:18 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:46:48 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:46:49 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:46:49 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:47:19 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:47:19 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:47:19 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:47:49 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:47:49 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:47:49 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:48:19 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:48:19 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:48:19 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:48:49 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:48:50 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:48:50 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:49:20 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:49:20 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:49:20 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:49:25 [INFO] Диспетчер запущен. Режим: loop | Длительность сессии: 30 мин | Cooldown: 1 мин | Пулов: 2
+2026-02-25 17:49:25 [INFO] ============================================================
+2026-02-25 17:49:25 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-02-25 17:49:25 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-02-25 17:49:25 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-02-25 17:49:25 [INFO] Майнер 'trex' запущен, PID=11096
+2026-02-25 17:49:25 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-02-25 17:49:37 [INFO] TCP-соединение: 10.54.102.21:52670 → 141.95.34.186:1010
+2026-02-25 17:49:43 [INFO] Получен сигнал 2 — завершение диспетчера…
+2026-02-25 17:49:43 [INFO] Завершение майнера 'trex' (PID=11096)…
+2026-02-25 17:49:43 [INFO] Майнер 'trex' остановлен.
+2026-02-25 17:49:50 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:49:50 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:49:50 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:50:20 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:50:21 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:50:21 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:50:51 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:50:51 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:50:51 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:51:10 [INFO] Диспетчер запущен. Режим: loop | Длительность сессии: 30 мин | Cooldown: 1 мин | Пулов: 2
+2026-02-25 17:51:10 [INFO] ============================================================
+2026-02-25 17:51:10 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-02-25 17:51:10 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-02-25 17:51:10 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-02-25 17:51:10 [INFO] Майнер 'trex' запущен, PID=16504
+2026-02-25 17:51:10 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-02-25 17:51:21 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:51:21 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:51:21 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:51:22 [INFO] TCP-соединение: 10.54.102.21:52713 → 141.95.124.89:1010
+2026-02-25 17:51:51 [INFO] src.scheduler: Запуск сессии: ETC (etc.2miners.com:1010)
+2026-02-25 17:51:52 [ERROR] src.scheduler: Ошибка сессии для пула etc.2miners.com:1010: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:51:52 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-02-25 17:52:16 [INFO] Получен сигнал 2 — завершение диспетчера…
+2026-02-25 17:52:16 [INFO] Завершение майнера 'trex' (PID=16504)…
+2026-02-25 17:52:16 [INFO] Майнер 'trex' остановлен.
+2026-02-25 17:52:22 [INFO] src.scheduler: Запуск сессии: RVN (stratum+tcp://kp.unmineable.com:3333)
+2026-02-25 17:52:22 [ERROR] src.scheduler: Ошибка сессии для пула stratum+tcp://kp.unmineable.com:3333: [WinError 2] Не удается найти указанный файл
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\scheduler.py", line 91, in _run_pool_session
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\src\process_manager.py", line 152, in start_miner
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Zhanibek\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] Не удается найти указанный файл
+2026-02-25 17:52:22 [INFO] src.scheduler: Пауза 30 с перед следующим пулом.
+2026-03-03 11:35:15 [INFO] === DRY-RUN режим: майнеры не будут запущены ===
+2026-03-03 11:35:15 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 2
+2026-03-03 11:35:15 [INFO] ============================================================
+2026-03-03 11:35:15 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 11:35:15 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 11:35:15 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 11:35:15 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=
+2026-03-03 11:35:15 [INFO] [DRY-RUN] Имитируем сессию 120 сек.
+2026-03-03 11:35:20 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=5.0
+2026-03-03 11:35:20 [INFO] Cooldown 30 сек…
+2026-03-03 11:35:50 [INFO] ============================================================
+2026-03-03 11:35:50 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 11:35:50 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 11:35:50 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 11:35:50 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 11:35:50 [INFO] [DRY-RUN] Имитируем сессию 120 сек.
+2026-03-03 11:35:55 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=5.0
+2026-03-03 11:35:55 [INFO] Cooldown 30 сек…
+2026-03-03 11:39:55 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 2
+2026-03-03 11:39:55 [INFO] ============================================================
+2026-03-03 11:39:55 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 11:39:55 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-03-03 11:39:56 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 11:39:56 [INFO] Майнер 'trex' запущен, PID=13692
+2026-03-03 11:39:56 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=
+2026-03-03 11:40:00 [INFO] TCP-соединение: 192.168.1.73:64960 → 141.95.124.99:1010
+2026-03-03 11:41:56 [INFO] Завершение майнера 'trex' (PID=13692)…
+2026-03-03 11:41:56 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:41:56 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=120.0
+2026-03-03 11:41:56 [INFO] Cooldown 30 сек…
+2026-03-03 11:42:26 [INFO] ============================================================
+2026-03-03 11:42:26 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 11:42:26 [INFO] Проверка доступности kp.unmineable.com:3333…
+2026-03-03 11:42:26 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 11:42:27 [INFO] Майнер 'trex' запущен, PID=22132
+2026-03-03 11:42:27 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 11:42:31 [INFO] TCP-соединение: 10.54.102.21:57706 → 159.223.72.70:3333
+2026-03-03 11:44:26 [INFO] Завершение майнера 'trex' (PID=22132)…
+2026-03-03 11:44:26 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:44:26 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=120.0
+2026-03-03 11:44:26 [INFO] Cooldown 30 сек…
+2026-03-03 11:44:37 [INFO] === DRY-RUN режим: майнеры не будут запущены ===
+2026-03-03 11:44:37 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 2
+2026-03-03 11:44:37 [INFO] ============================================================
+2026-03-03 11:44:37 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 11:44:37 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 11:44:37 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 11:44:37 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-03-03 11:44:37 [INFO] [DRY-RUN] Имитируем сессию 120 сек.
+2026-03-03 11:44:42 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=5.0
+2026-03-03 11:44:42 [INFO] Cooldown 30 сек…
+2026-03-03 11:45:12 [INFO] ============================================================
+2026-03-03 11:45:12 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 11:45:12 [INFO] Запуск майнера 'trex': c:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 11:45:12 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 11:45:12 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 11:45:12 [INFO] [DRY-RUN] Имитируем сессию 120 сек.
+2026-03-03 11:45:17 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=5.0
+2026-03-03 11:45:17 [INFO] Cooldown 30 сек…
+2026-03-03 11:47:09 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 2
+2026-03-03 11:47:09 [INFO] ============================================================
+2026-03-03 11:47:09 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 11:47:09 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-03-03 11:47:09 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 11:47:10 [INFO] Майнер 'trex' запущен, PID=11436
+2026-03-03 11:47:10 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-03-03 11:47:14 [INFO] TCP-соединение: 10.54.102.21:55580 → 141.95.124.98:1010
+2026-03-03 11:49:09 [INFO] Завершение майнера 'trex' (PID=11436)…
+2026-03-03 11:49:09 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:49:09 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.98 | duration=120.0
+2026-03-03 11:49:09 [INFO] Cooldown 30 сек…
+2026-03-03 11:49:39 [INFO] ============================================================
+2026-03-03 11:49:39 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 11:49:39 [INFO] Проверка доступности kp.unmineable.com:3333…
+2026-03-03 11:49:39 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 11:49:40 [INFO] Майнер 'trex' запущен, PID=9008
+2026-03-03 11:49:40 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 11:49:44 [INFO] TCP-соединение: 10.54.102.21:49270 → 159.223.72.70:3333
+2026-03-03 11:51:39 [INFO] Завершение майнера 'trex' (PID=9008)…
+2026-03-03 11:51:39 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:51:39 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=120.0
+2026-03-03 11:51:39 [INFO] Cooldown 30 сек…
+2026-03-03 11:52:39 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 2
+2026-03-03 11:52:39 [INFO] ============================================================
+2026-03-03 11:52:39 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 11:52:39 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-03-03 11:52:39 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 11:52:40 [INFO] Майнер 'trex' запущен, PID=6420
+2026-03-03 11:52:40 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=
+2026-03-03 11:52:44 [INFO] TCP-соединение: 10.54.102.21:52858 → 141.95.124.99:1010
+2026-03-03 11:53:39 [INFO] Завершение майнера 'trex' (PID=6420)…
+2026-03-03 11:53:39 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:53:39 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=60.0
+2026-03-03 11:53:39 [INFO] Cooldown 6 сек…
+2026-03-03 11:53:45 [INFO] ============================================================
+2026-03-03 11:53:45 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 11:53:45 [INFO] Проверка доступности kp.unmineable.com:3333…
+2026-03-03 11:53:45 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 11:53:46 [INFO] Майнер 'trex' запущен, PID=18536
+2026-03-03 11:53:46 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 11:53:50 [INFO] TCP-соединение: 10.54.102.21:53137 → 159.223.72.70:3333
+2026-03-03 11:54:45 [INFO] Завершение майнера 'trex' (PID=18536)…
+2026-03-03 11:54:45 [INFO] Майнер 'trex' остановлен.
+2026-03-03 11:54:45 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=60.0
+2026-03-03 11:54:45 [INFO] Cooldown 6 сек…
+2026-03-03 12:10:23 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-03 12:10:23 [INFO] ============================================================
+2026-03-03 12:10:23 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 12:10:23 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-03-03 12:10:24 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 12:10:25 [INFO] Майнер 'trex' запущен, PID=12280
+2026-03-03 12:10:25 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.35.152 | duration=
+2026-03-03 12:10:29 [INFO] TCP-соединение: 10.54.102.21:49678 → 141.95.35.152:1010
+2026-03-03 12:11:24 [INFO] Завершение майнера 'trex' (PID=12280)…
+2026-03-03 12:11:24 [INFO] Майнер 'trex' остановлен.
+2026-03-03 12:11:24 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.35.152 | duration=60.0
+2026-03-03 12:11:24 [INFO] Cooldown 6 сек…
+2026-03-03 12:11:30 [INFO] ============================================================
+2026-03-03 12:11:30 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 12:11:30 [INFO] Проверка доступности kp.unmineable.com:3333…
+2026-03-03 12:11:30 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 12:11:30 [INFO] Майнер 'trex' запущен, PID=9836
+2026-03-03 12:11:30 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 12:11:34 [INFO] TCP-соединение: 10.54.102.21:49705 → 159.223.72.70:3333
+2026-03-03 12:12:30 [INFO] Завершение майнера 'trex' (PID=9836)…
+2026-03-03 12:12:30 [INFO] Майнер 'trex' остановлен.
+2026-03-03 12:12:30 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=60.0
+2026-03-03 12:12:30 [INFO] Cooldown 6 сек…
+2026-03-03 12:12:36 [INFO] ============================================================
+2026-03-03 12:12:36 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 12:12:36 [INFO] Проверка доступности etc.hiveon.com:4444…
+2026-03-03 12:12:36 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-03 12:12:36 [INFO] Майнер 'lolminer' запущен, PID=19252
+2026-03-03 12:12:36 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-03-03 12:12:40 [INFO] TCP-соединение: 10.54.102.21:52422 → 65.109.39.107:4444
+2026-03-03 12:13:36 [INFO] Завершение майнера 'lolminer' (PID=19252)…
+2026-03-03 12:13:36 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 12:13:36 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=60.0
+2026-03-03 12:13:36 [INFO] Cooldown 6 сек…
+2026-03-03 12:13:42 [INFO] ============================================================
+2026-03-03 12:13:42 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 12:13:43 [INFO] Проверка доступности pool.supportxmr.com:5555…
+2026-03-03 12:13:43 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 12:13:43 [INFO] Майнер 'xmrig' запущен, PID=10036
+2026-03-03 12:13:43 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=
+2026-03-03 12:13:45 [INFO] TCP-соединение: 10.54.102.21:52330 → 107.178.98.234:5555
+2026-03-03 12:14:43 [INFO] Завершение майнера 'xmrig' (PID=10036)…
+2026-03-03 12:14:43 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 12:14:43 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=60.0
+2026-03-03 12:14:43 [INFO] Cooldown 6 сек…
+2026-03-03 12:14:49 [INFO] ============================================================
+2026-03-03 12:14:49 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-03 12:14:49 [INFO] Проверка доступности rvn.hiveon.com:8888…
+2026-03-03 12:14:49 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-03 12:14:50 [INFO] Майнер 'trex' запущен, PID=10300
+2026-03-03 12:14:50 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=
+2026-03-03 12:14:54 [INFO] TCP-соединение: 10.54.102.21:52340 → 65.108.142.55:8888
+2026-03-03 12:15:49 [INFO] Завершение майнера 'trex' (PID=10300)…
+2026-03-03 12:15:49 [INFO] Майнер 'trex' остановлен.
+2026-03-03 12:15:49 [INFO] [Stop] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=60.0
+2026-03-03 12:15:49 [INFO] Cooldown 6 сек…
+2026-03-03 12:15:55 [INFO] ============================================================
+2026-03-03 12:15:55 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-03 12:15:55 [INFO] Проверка доступности rx.unmineable.com:80…
+2026-03-03 12:15:56 [ERROR] Необработанная ошибка в сессии 'Stratum_v1_80_BTC_unmineable_XMRIG': Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 557, in run
+    self._run_pool_session(pool_cfg, miner_name, miner_cfg)
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 627, in _run_pool_session
+    started = miner.start()
+              ^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 421, in start
+    cmd = self._build_cmd()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 403, in _build_cmd
+    algo = self._get_algo()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 393, in _get_algo
+    raise ValueError(
+ValueError: Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+2026-03-03 12:15:56 [INFO] [Error] BTC | stratum+tcp://rx.unmineable.com:80 | pool=N/A | duration=0
+2026-03-03 12:15:56 [INFO] ============================================================
+2026-03-03 12:15:56 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 12:15:56 [INFO] Проверка доступности etc.poolbinance.com:443…
+2026-03-03 12:15:56 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-03-03 12:15:56 [INFO] Майнер 'lolminer' запущен, PID=9844
+2026-03-03 12:15:56 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=
+2026-03-03 12:15:58 [INFO] TCP-соединение: 10.54.102.21:52365 → 99.83.144.230:443
+2026-03-03 12:16:56 [INFO] Завершение майнера 'lolminer' (PID=9844)…
+2026-03-03 12:16:56 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 12:16:56 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=60.0
+2026-03-03 12:16:56 [INFO] Cooldown 6 сек…
+2026-03-03 12:17:02 [INFO] ============================================================
+2026-03-03 12:17:02 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 12:17:02 [INFO] Проверка доступности etc.poolbinance.com:25…
+2026-03-03 12:17:02 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-03-03 12:17:02 [INFO] Майнер 'lolminer' запущен, PID=2268
+2026-03-03 12:17:02 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=
+2026-03-03 12:17:04 [INFO] TCP-соединение: 10.54.102.21:54195 → 99.83.144.230:25
+2026-03-03 12:18:02 [INFO] Завершение майнера 'lolminer' (PID=2268)…
+2026-03-03 12:18:02 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 12:18:02 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=60.0
+2026-03-03 12:18:02 [INFO] Cooldown 6 сек…
+2026-03-03 12:18:08 [INFO] ============================================================
+2026-03-03 12:18:08 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 12:18:08 [INFO] Проверка доступности pool.supportxmr.com:443…
+2026-03-03 12:18:08 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 12:18:08 [INFO] Майнер 'xmrig' запущен, PID=12104
+2026-03-03 12:18:08 [INFO] [Start] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=
+2026-03-03 12:18:11 [INFO] TCP-соединение: 10.54.102.21:54206 → 107.178.98.234:443
+2026-03-03 12:19:08 [INFO] Завершение майнера 'xmrig' (PID=12104)…
+2026-03-03 12:19:08 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 12:19:08 [INFO] [Stop] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=60.0
+2026-03-03 12:19:08 [INFO] Cooldown 6 сек…
+2026-03-03 12:19:14 [INFO] ============================================================
+2026-03-03 12:19:14 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-03-03 12:19:14 [INFO] Проверка доступности stratum+tls://kp.unmineable.com:443…
+2026-03-03 12:19:14 [WARNING] Порт stratum+tls://kp.unmineable.com:443 недоступен — пропускаем сессию.
+2026-03-03 12:19:14 [INFO] [Skip] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=
+2026-03-03 12:19:14 [INFO] ============================================================
+2026-03-03 12:19:14 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 12:19:15 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200…
+2026-03-03 12:19:15 [ERROR] Необработанная ошибка в сессии 'BTC-SV1-Nicehash_9200_XMpig': Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 557, in run
+    self._run_pool_session(pool_cfg, miner_name, miner_cfg)
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 627, in _run_pool_session
+    started = miner.start()
+              ^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 421, in start
+    cmd = self._build_cmd()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 403, in _build_cmd
+    algo = self._get_algo()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 393, in _get_algo
+    raise ValueError(
+ValueError: Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+2026-03-03 12:19:15 [INFO] [Error] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=N/A | duration=0
+2026-03-03 12:19:15 [INFO] ============================================================
+2026-03-03 12:19:15 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 12:19:15 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443…
+2026-03-03 12:19:15 [ERROR] Необработанная ошибка в сессии 'BTC-SV1-Nicehash_443_XMpig': Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+Traceback (most recent call last):
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 557, in run
+    self._run_pool_session(pool_cfg, miner_name, miner_cfg)
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 627, in _run_pool_session
+    started = miner.start()
+              ^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 421, in start
+    cmd = self._build_cmd()
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 403, in _build_cmd
+    algo = self._get_algo()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\dispatcher.py", line 393, in _get_algo
+    raise ValueError(
+ValueError: Майнер 'xmrig' не поддерживает монету 'BTC'. Доступные монеты: ['XMR', 'ETC', 'RVN']
+2026-03-03 12:19:15 [INFO] [Error] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=N/A | duration=0
+2026-03-03 12:25:43 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 3
+2026-03-03 12:25:43 [INFO] ============================================================
+2026-03-03 12:25:43 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-03 12:25:43 [INFO] Проверка доступности rx.unmineable.com:80…
+2026-03-03 12:25:43 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 12:25:43 [INFO] Майнер 'xmrig' запущен, PID=19164
+2026-03-03 12:25:43 [INFO] [Start] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=
+2026-03-03 12:25:45 [INFO] TCP-соединение: 10.54.102.21:55095 → 146.190.87.102:80
+2026-03-03 12:26:43 [INFO] Завершение майнера 'xmrig' (PID=19164)…
+2026-03-03 12:26:43 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 12:26:43 [INFO] [Stop] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=60.0
+2026-03-03 12:26:43 [INFO] Cooldown 6 сек…
+2026-03-03 12:26:49 [INFO] ============================================================
+2026-03-03 12:26:49 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 12:26:51 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200…
+2026-03-03 12:26:52 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 12:26:52 [INFO] Майнер 'xmrig' запущен, PID=18456
+2026-03-03 12:26:52 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=
+2026-03-03 12:27:12 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-03-03 12:27:52 [INFO] Завершение майнера 'xmrig' (PID=18456)…
+2026-03-03 12:27:52 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 12:27:52 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=60.0
+2026-03-03 12:27:52 [INFO] Cooldown 6 сек…
+2026-03-03 12:27:58 [INFO] ============================================================
+2026-03-03 12:27:58 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 12:27:58 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443…
+2026-03-03 12:27:59 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 12:27:59 [INFO] Майнер 'xmrig' запущен, PID=3336
+2026-03-03 12:27:59 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=
+2026-03-03 12:28:15 [INFO] TCP-соединение: 10.54.102.21:51751 → 34.149.22.228:443
+2026-03-03 12:28:59 [INFO] Завершение майнера 'xmrig' (PID=3336)…
+2026-03-03 12:28:59 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 12:28:59 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=60.0
+2026-03-03 12:28:59 [INFO] Cooldown 6 сек…
+2026-03-03 12:30:07 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 10 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-03 12:30:07 [INFO] ============================================================
+2026-03-03 12:30:07 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 12:30:11 [INFO] Проверка доступности etc.2miners.com:1010…
+2026-03-03 12:30:15 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 12:30:17 [INFO] Майнер 'trex' запущен, PID=8496
+2026-03-03 12:30:17 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-03-03 12:30:21 [INFO] TCP-соединение: 10.54.102.21:51847 → 141.95.34.44:1010
+2026-03-03 12:40:15 [INFO] Завершение майнера 'trex' (PID=8496)…
+2026-03-03 12:40:15 [INFO] Майнер 'trex' остановлен.
+2026-03-03 12:40:15 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.34.44 | duration=600.0
+2026-03-03 12:40:15 [INFO] Cooldown 30 сек…
+2026-03-03 12:40:45 [INFO] ============================================================
+2026-03-03 12:40:45 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 12:40:45 [INFO] Проверка доступности kp.unmineable.com:3333…
+2026-03-03 12:40:45 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 12:40:46 [INFO] Майнер 'trex' запущен, PID=20468
+2026-03-03 12:40:46 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 12:40:52 [INFO] TCP-соединение: 10.54.102.21:62981 → 159.223.72.70:3333
+2026-03-03 12:50:45 [INFO] Завершение майнера 'trex' (PID=20468)…
+2026-03-03 12:50:45 [INFO] Майнер 'trex' остановлен.
+2026-03-03 12:50:45 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=600.0
+2026-03-03 12:50:45 [INFO] Cooldown 30 сек…
+2026-03-03 12:51:15 [INFO] ============================================================
+2026-03-03 12:51:15 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 12:51:15 [INFO] Проверка доступности etc.hiveon.com:4444…
+2026-03-03 12:51:16 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-03 12:51:16 [INFO] Майнер 'lolminer' запущен, PID=18564
+2026-03-03 12:51:16 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-03-03 12:51:20 [INFO] TCP-соединение: 10.54.102.21:55739 → 65.109.39.107:4444
+2026-03-03 13:01:16 [INFO] Завершение майнера 'lolminer' (PID=18564)…
+2026-03-03 13:01:18 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 13:01:18 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=600.0
+2026-03-03 13:01:18 [INFO] Cooldown 30 сек…
+2026-03-03 13:01:48 [INFO] ============================================================
+2026-03-03 13:01:48 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 13:01:48 [INFO] Проверка доступности pool.supportxmr.com:5555…
+2026-03-03 13:01:48 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 13:01:48 [INFO] Майнер 'xmrig' запущен, PID=14600
+2026-03-03 13:01:48 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=
+2026-03-03 13:01:50 [INFO] TCP-соединение: 10.54.102.21:59201 → 107.178.98.234:5555
+2026-03-03 13:11:48 [INFO] Завершение майнера 'xmrig' (PID=14600)…
+2026-03-03 13:11:48 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 13:11:48 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=600.0
+2026-03-03 13:11:48 [INFO] Cooldown 30 сек…
+2026-03-03 13:12:18 [INFO] ============================================================
+2026-03-03 13:12:18 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-03 13:12:18 [INFO] Проверка доступности rvn.hiveon.com:8888…
+2026-03-03 13:12:18 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-03 13:12:20 [INFO] Майнер 'trex' запущен, PID=3108
+2026-03-03 13:12:20 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=
+2026-03-03 13:12:24 [INFO] TCP-соединение: 10.54.102.21:57911 → 65.108.142.55:8888
+2026-03-03 13:22:18 [INFO] Завершение майнера 'trex' (PID=3108)…
+2026-03-03 13:22:19 [INFO] Майнер 'trex' остановлен.
+2026-03-03 13:22:19 [INFO] [Stop] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=600.0
+2026-03-03 13:22:19 [INFO] Cooldown 30 сек…
+2026-03-03 13:22:49 [INFO] ============================================================
+2026-03-03 13:22:49 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-03 13:22:49 [INFO] Проверка доступности rx.unmineable.com:80…
+2026-03-03 13:22:49 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 13:22:49 [INFO] Майнер 'xmrig' запущен, PID=20412
+2026-03-03 13:22:49 [INFO] [Start] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=
+2026-03-03 13:22:51 [INFO] TCP-соединение: 10.54.102.21:49169 → 146.190.87.102:80
+2026-03-03 13:32:49 [INFO] Завершение майнера 'xmrig' (PID=20412)…
+2026-03-03 13:32:49 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 13:32:49 [INFO] [Stop] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=600.0
+2026-03-03 13:32:49 [INFO] Cooldown 30 сек…
+2026-03-03 13:33:19 [INFO] ============================================================
+2026-03-03 13:33:19 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 13:33:19 [INFO] Проверка доступности etc.poolbinance.com:443…
+2026-03-03 13:33:19 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-03-03 13:33:19 [INFO] Майнер 'lolminer' запущен, PID=9432
+2026-03-03 13:33:19 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=75.2.79.211 | duration=
+2026-03-03 13:33:24 [INFO] TCP-соединение: 10.54.102.21:57656 → 99.83.144.230:443
+2026-03-03 13:43:19 [INFO] Завершение майнера 'lolminer' (PID=9432)…
+2026-03-03 13:43:22 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 13:43:22 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=600.0
+2026-03-03 13:43:22 [INFO] Cooldown 30 сек…
+2026-03-03 13:43:52 [INFO] ============================================================
+2026-03-03 13:43:52 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 13:43:54 [INFO] Проверка доступности etc.poolbinance.com:25…
+2026-03-03 13:43:55 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-03-03 13:43:55 [INFO] Майнер 'lolminer' запущен, PID=2400
+2026-03-03 13:43:55 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=
+2026-03-03 13:43:59 [INFO] TCP-соединение: 10.54.102.21:57663 → 99.83.144.230:25
+2026-03-03 13:53:55 [INFO] Завершение майнера 'lolminer' (PID=2400)…
+2026-03-03 13:53:57 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 13:53:57 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=600.0
+2026-03-03 13:53:57 [INFO] Cooldown 30 сек…
+2026-03-03 13:54:27 [INFO] ============================================================
+2026-03-03 13:54:27 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 13:54:27 [INFO] Проверка доступности pool.supportxmr.com:443…
+2026-03-03 13:54:27 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 13:54:27 [INFO] Майнер 'xmrig' запущен, PID=11316
+2026-03-03 13:54:27 [INFO] [Start] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=
+2026-03-03 13:54:29 [INFO] TCP-соединение: 10.54.102.21:49705 → 107.178.98.234:443
+2026-03-03 14:04:27 [INFO] Завершение майнера 'xmrig' (PID=11316)…
+2026-03-03 14:04:27 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 14:04:27 [INFO] [Stop] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=600.0
+2026-03-03 14:04:27 [INFO] Cooldown 30 сек…
+2026-03-03 14:04:57 [INFO] ============================================================
+2026-03-03 14:04:57 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-03-03 14:04:57 [INFO] Проверка доступности stratum+tls://kp.unmineable.com:443…
+2026-03-03 14:04:57 [WARNING] Порт stratum+tls://kp.unmineable.com:443 недоступен — пропускаем сессию.
+2026-03-03 14:04:57 [INFO] [Skip] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=
+2026-03-03 14:04:57 [INFO] ============================================================
+2026-03-03 14:04:57 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 14:04:57 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200…
+2026-03-03 14:04:59 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:04:59 [INFO] Майнер 'xmrig' запущен, PID=22308
+2026-03-03 14:04:59 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=
+2026-03-03 14:05:03 [INFO] TCP-соединение: 10.54.102.21:62710 → 34.149.22.228:9200
+2026-03-03 14:14:59 [INFO] Завершение майнера 'xmrig' (PID=22308)…
+2026-03-03 14:14:59 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 14:14:59 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=600.0
+2026-03-03 14:14:59 [INFO] Cooldown 30 сек…
+2026-03-03 14:15:29 [INFO] ============================================================
+2026-03-03 14:15:29 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 14:15:29 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443…
+2026-03-03 14:15:29 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:15:29 [INFO] Майнер 'xmrig' запущен, PID=21608
+2026-03-03 14:15:29 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=
+2026-03-03 14:15:49 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-03-03 14:25:29 [INFO] Завершение майнера 'xmrig' (PID=21608)…
+2026-03-03 14:25:29 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 14:25:29 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=600.0
+2026-03-03 14:25:29 [INFO] Cooldown 30 сек…
+2026-03-03 14:56:58 [INFO] === DRY-RUN режим: майнеры не будут запущены ===
+2026-03-03 14:56:58 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-03 14:56:58 [INFO] ============================================================
+2026-03-03 14:56:58 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 14:56:58 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 14:56:58 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:56:58 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-03-03 14:56:58 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:57:03 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=5.0
+2026-03-03 14:57:03 [INFO] Cooldown 6 сек...
+2026-03-03 14:57:09 [INFO] ============================================================
+2026-03-03 14:57:09 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 14:57:11 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 14:57:11 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:57:11 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 14:57:11 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:57:16 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=5.0
+2026-03-03 14:57:16 [INFO] Cooldown 6 сек...
+2026-03-03 14:57:22 [INFO] ============================================================
+2026-03-03 14:57:22 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 14:57:22 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-03 14:57:22 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:57:22 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-03-03 14:57:22 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:57:27 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=5.0
+2026-03-03 14:57:27 [INFO] Cooldown 6 сек...
+2026-03-03 14:57:33 [INFO] ============================================================
+2026-03-03 14:57:33 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 14:57:33 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:57:33 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:57:33 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=
+2026-03-03 14:57:33 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:57:38 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=5.0
+2026-03-03 14:57:38 [INFO] Cooldown 6 сек...
+2026-03-03 14:57:44 [INFO] ============================================================
+2026-03-03 14:57:44 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-03 14:57:45 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-03 14:57:45 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:57:45 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=142.132.222.144 | duration=
+2026-03-03 14:57:45 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:57:50 [INFO] [Stop] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=142.132.222.144 | duration=5.0
+2026-03-03 14:57:50 [INFO] Cooldown 6 сек...
+2026-03-03 14:57:56 [INFO] ============================================================
+2026-03-03 14:57:56 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-03 14:57:57 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:57:57 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:57:57 [INFO] [Start] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=
+2026-03-03 14:57:57 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:02 [INFO] [Stop] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=5.0
+2026-03-03 14:58:02 [INFO] Cooldown 6 сек...
+2026-03-03 14:58:08 [INFO] ============================================================
+2026-03-03 14:58:08 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 14:58:08 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-03-03 14:58:08 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:58:08 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=
+2026-03-03 14:58:08 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:13 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=5.0
+2026-03-03 14:58:13 [INFO] Cooldown 6 сек...
+2026-03-03 14:58:19 [INFO] ============================================================
+2026-03-03 14:58:19 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 14:58:19 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-03-03 14:58:19 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:58:19 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=
+2026-03-03 14:58:19 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:24 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=5.0
+2026-03-03 14:58:24 [INFO] Cooldown 6 сек...
+2026-03-03 14:58:30 [INFO] ============================================================
+2026-03-03 14:58:30 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 14:58:30 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:58:30 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:58:30 [INFO] [Start] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=
+2026-03-03 14:58:30 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:35 [INFO] [Stop] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=5.0
+2026-03-03 14:58:35 [INFO] Cooldown 6 сек...
+2026-03-03 14:58:41 [INFO] ============================================================
+2026-03-03 14:58:41 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-03-03 14:58:41 [WARNING] Исполняемый файл не найден: C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\SRBMiner-Multi-3-1-7\SRBMiner-MULTI.exe — сессия пропущена.
+2026-03-03 14:58:41 [INFO] [Error] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=0
+2026-03-03 14:58:41 [INFO] ============================================================
+2026-03-03 14:58:41 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 14:58:43 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:58:43 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:58:43 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=
+2026-03-03 14:58:43 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:48 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=5.0
+2026-03-03 14:58:48 [INFO] Cooldown 6 сек...
+2026-03-03 14:58:54 [INFO] ============================================================
+2026-03-03 14:58:54 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 14:58:54 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 14:58:54 [INFO] [DRY-RUN] Реальный запуск пропущен.
+2026-03-03 14:58:54 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=
+2026-03-03 14:58:54 [INFO] [DRY-RUN] Имитируем сессию 60 сек.
+2026-03-03 14:58:59 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=5.0
+2026-03-03 14:58:59 [INFO] Cooldown 6 сек...
+2026-03-03 15:03:48 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-03 15:03:48 [INFO] ============================================================
+2026-03-03 15:03:48 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-03 15:03:48 [INFO] Проверка доступности etc.2miners.com:1010...
+2026-03-03 15:03:48 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-03 15:03:48 [INFO] Майнер 'trex' запущен, PID=15076
+2026-03-03 15:03:48 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.89 | duration=
+2026-03-03 15:03:50 [INFO] TCP-соединение: 192.168.1.73:52112 -> 141.95.34.186:1010
+2026-03-03 15:04:48 [INFO] Завершение майнера 'trex' (PID=15076)...
+2026-03-03 15:04:48 [INFO] Майнер 'trex' остановлен.
+2026-03-03 15:04:48 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.34.186 | duration=60.0
+2026-03-03 15:04:48 [INFO] Cooldown 6 сек...
+2026-03-03 15:04:54 [INFO] ============================================================
+2026-03-03 15:04:54 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-03 15:04:55 [INFO] Проверка доступности kp.unmineable.com:3333...
+2026-03-03 15:04:55 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-03 15:04:55 [INFO] Майнер 'trex' запущен, PID=25708
+2026-03-03 15:04:55 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-03 15:04:57 [INFO] TCP-соединение: 192.168.1.73:52142 -> 159.223.72.70:3333
+2026-03-03 15:05:55 [INFO] Завершение майнера 'trex' (PID=25708)...
+2026-03-03 15:05:55 [INFO] Майнер 'trex' остановлен.
+2026-03-03 15:05:55 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=60.0
+2026-03-03 15:05:55 [INFO] Cooldown 6 сек...
+2026-03-03 15:06:01 [INFO] ============================================================
+2026-03-03 15:06:01 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 15:06:01 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-03-03 15:06:01 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-03 15:06:01 [INFO] Майнер 'lolminer' запущен, PID=26172
+2026-03-03 15:06:01 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-03-03 15:06:05 [INFO] TCP-соединение: 192.168.1.73:52163 -> 65.109.39.107:4444
+2026-03-03 15:07:01 [INFO] Завершение майнера 'lolminer' (PID=26172)...
+2026-03-03 15:07:01 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 15:07:01 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=60.0
+2026-03-03 15:07:01 [INFO] Cooldown 6 сек...
+2026-03-03 15:07:07 [INFO] ============================================================
+2026-03-03 15:07:07 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 15:07:07 [INFO] Проверка доступности pool.supportxmr.com:5555...
+2026-03-03 15:07:07 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 15:07:07 [INFO] Майнер 'xmrig' запущен, PID=22888
+2026-03-03 15:07:07 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=
+2026-03-03 15:07:09 [INFO] TCP-соединение: 192.168.1.73:63010 -> 107.178.98.234:5555
+2026-03-03 15:08:07 [INFO] Завершение майнера 'xmrig' (PID=22888)...
+2026-03-03 15:08:07 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 15:08:07 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=60.0
+2026-03-03 15:08:07 [INFO] Cooldown 6 сек...
+2026-03-03 15:08:13 [INFO] ============================================================
+2026-03-03 15:08:13 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-03 15:08:14 [INFO] Проверка доступности rvn.hiveon.com:8888...
+2026-03-03 15:08:14 [INFO] Запуск майнера 'trex': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\trex\t-rex.exe -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-03 15:08:14 [INFO] Майнер 'trex' запущен, PID=14328
+2026-03-03 15:08:14 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=
+2026-03-03 15:08:16 [INFO] TCP-соединение: 192.168.1.73:63023 -> 65.108.142.55:8888
+2026-03-03 15:09:14 [INFO] Завершение майнера 'trex' (PID=14328)...
+2026-03-03 15:09:14 [INFO] Майнер 'trex' остановлен.
+2026-03-03 15:09:14 [INFO] [Stop] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=60.0
+2026-03-03 15:09:14 [INFO] Cooldown 6 сек...
+2026-03-03 15:09:20 [INFO] ============================================================
+2026-03-03 15:09:20 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-03 15:09:20 [INFO] Проверка доступности rx.unmineable.com:80...
+2026-03-03 15:09:20 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 15:09:20 [INFO] Майнер 'xmrig' запущен, PID=24828
+2026-03-03 15:09:20 [INFO] [Start] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=
+2026-03-03 15:09:22 [INFO] TCP-соединение: 192.168.1.73:63042 -> 146.190.87.102:80
+2026-03-03 15:10:20 [INFO] Завершение майнера 'xmrig' (PID=24828)...
+2026-03-03 15:10:20 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 15:10:20 [INFO] [Stop] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=60.0
+2026-03-03 15:10:20 [INFO] Cooldown 6 сек...
+2026-03-03 15:10:26 [INFO] ============================================================
+2026-03-03 15:10:26 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 15:10:26 [INFO] Проверка доступности etc.poolbinance.com:443...
+2026-03-03 15:10:26 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-03-03 15:10:26 [INFO] Майнер 'lolminer' запущен, PID=14448
+2026-03-03 15:10:26 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=75.2.79.211 | duration=
+2026-03-03 15:10:31 [INFO] TCP-соединение: 192.168.1.73:57938 -> 75.2.79.211:443
+2026-03-03 15:11:26 [INFO] Завершение майнера 'lolminer' (PID=14448)...
+2026-03-03 15:11:29 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 15:11:29 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=75.2.79.211 | duration=60.0
+2026-03-03 15:11:29 [INFO] Cooldown 6 сек...
+2026-03-03 15:11:35 [INFO] ============================================================
+2026-03-03 15:11:35 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-03 15:11:35 [INFO] Проверка доступности etc.poolbinance.com:25...
+2026-03-03 15:11:35 [INFO] Запуск майнера 'lolminer': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\lolminer\1.93\lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-03-03 15:11:35 [INFO] Майнер 'lolminer' запущен, PID=7896
+2026-03-03 15:11:35 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=
+2026-03-03 15:11:37 [INFO] TCP-соединение: 192.168.1.73:63211 -> 75.2.79.211:25
+2026-03-03 15:12:35 [INFO] Завершение майнера 'lolminer' (PID=7896)...
+2026-03-03 15:12:37 [INFO] Майнер 'lolminer' остановлен.
+2026-03-03 15:12:37 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=60.0
+2026-03-03 15:12:37 [INFO] Cooldown 6 сек...
+2026-03-03 15:12:43 [INFO] ============================================================
+2026-03-03 15:12:43 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-03 15:12:43 [INFO] Проверка доступности pool.supportxmr.com:443...
+2026-03-03 15:12:43 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 15:12:43 [INFO] Майнер 'xmrig' запущен, PID=5208
+2026-03-03 15:12:43 [INFO] [Start] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=
+2026-03-03 15:12:45 [INFO] TCP-соединение: 192.168.1.73:63227 -> 107.178.98.234:443
+2026-03-03 15:13:43 [INFO] Завершение майнера 'xmrig' (PID=5208)...
+2026-03-03 15:13:43 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 15:13:43 [INFO] [Stop] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=60.0
+2026-03-03 15:13:43 [INFO] Cooldown 6 сек...
+2026-03-03 15:13:49 [INFO] ============================================================
+2026-03-03 15:13:49 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-03-03 15:13:49 [INFO] Проверка доступности stratum+tls://kp.unmineable.com:443...
+2026-03-03 15:13:49 [WARNING] Порт stratum+tls://kp.unmineable.com:443 недоступен — пропускаем сессию.
+2026-03-03 15:13:49 [INFO] [Skip] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=
+2026-03-03 15:13:49 [INFO] ============================================================
+2026-03-03 15:13:49 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 15:13:49 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200...
+2026-03-03 15:13:49 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 15:13:49 [INFO] Майнер 'xmrig' запущен, PID=4072
+2026-03-03 15:13:49 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=
+2026-03-03 15:14:09 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-03-03 15:14:49 [INFO] Завершение майнера 'xmrig' (PID=4072)...
+2026-03-03 15:14:49 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 15:14:49 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=60.0
+2026-03-03 15:14:49 [INFO] Cooldown 6 сек...
+2026-03-03 15:14:55 [INFO] ============================================================
+2026-03-03 15:14:55 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-03 15:14:55 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443...
+2026-03-03 15:14:55 [INFO] Запуск майнера 'xmrig': C:\Users\Zhanibek\OneDrive\Документы\Project\Mining\miners\xmrig\xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-03 15:14:55 [INFO] Майнер 'xmrig' запущен, PID=24592
+2026-03-03 15:14:55 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=
+2026-03-03 15:15:15 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-03-03 15:15:55 [INFO] Завершение майнера 'xmrig' (PID=24592)...
+2026-03-03 15:15:55 [INFO] Майнер 'xmrig' остановлен.
+2026-03-03 15:15:55 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=60.0
+2026-03-03 15:15:55 [INFO] Cooldown 6 сек...
