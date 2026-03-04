@@ -3,6 +3,7 @@
 # =============================================================================
 
 dispatcher:
+
   mining_duration: 1
   cooldown_period: 0.1
   loop: false
@@ -12,7 +13,9 @@ dispatcher:
 
 miners:
   trex:
+
     executable: miners_linux/trex/t-rex
+
     algo_map:
       ETC: etchash
       RVN: kawpow
@@ -20,7 +23,9 @@ miners:
       FIRO: firopow
 
   gminer:
+
     executable: miners_linux/gminer/miner
+
     algo_map:
       ETC: etchash
       RVN: kawpow
@@ -28,7 +33,9 @@ miners:
       BEAM: beamhashIII
 
   lolminer:
+
     executable: miners_linux/lolminer/lolMiner
+
     algo_map:
       ETC: ETCHASH
       RVN: KAWPOW
@@ -36,7 +43,9 @@ miners:
       BEAM: BEAM-III
 
   srbminer:
+
     executable: miners_linux/SRBMiner-Multi/SRBMiner-MULTI
+
     algo_map:
       ETC: etchash
       RVN: kawpow
@@ -44,7 +53,9 @@ miners:
       ERGO: autolykos2
 
   xmrig:
+
     executable: miners_linux/xmrig/xmrig
+
     algo_map:
       XMR: rx/0
       BTC: rx/0
