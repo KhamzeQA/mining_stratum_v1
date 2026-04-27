@@ -99,6 +99,10 @@ class MinerProcess:
             "1",
             "--no-color",
         ]
+    
+    def _build_args_cpuminer(self, algo: str, url: str, wallet: str, password: str) -> List[str]:
+        exe = self._resolve_exe()
+        return [exe, "-a", algo, "-o", url, "-u", wallet, "-p", password]
 
     _BUILDERS = {
         "trex": _build_args_trex,
@@ -106,6 +110,7 @@ class MinerProcess:
         "lolminer": _build_args_lolminer,
         "srbminer": _build_args_srbminer,
         "xmrig": _build_args_xmrig,
+        "cpuminer": _build_args_cpuminer,
     }
 
     def _resolve_exe(self) -> str:

@@ -235,4 +235,4 @@ pools:
   #   url: "stratum2+tcp://v2.stratum.braiins.com:3336"
   #   wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
   #   password: "x"
-  #   miner: xmrig
+  #   miner: cpuminer

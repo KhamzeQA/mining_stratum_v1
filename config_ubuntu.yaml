@@ -55,6 +55,11 @@ miners:
       BTC: rx/0
       ETC: etchash
       RVN: kawpow
+  
+  cpuminer:
+    executable: "miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2"
+    algo_map:
+      BTC: "sha256d" 
 
 # -----------------------------------------------------------------------------
 # Пулы: список сессий майнинга в порядке ротации
@@ -226,7 +231,7 @@ pools:
     coin: BTC
     protocol: stratum_v2
     url: "stratum2+tcp://v2.stratum.braiins.com:3336"
-    wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
+    wallet: "lalsr.test_sv2"
     password: "x"
-    miner: xmrig
+    miner: cpuminer
 
