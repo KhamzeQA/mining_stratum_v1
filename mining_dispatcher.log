@@ -1863,3 +1863,198 @@ ValueError: Майнер 'xmrig' не поддерживает монету 'BTC
 2026-04-27 14:29:15 [INFO] Проверка доступности stratum2+tcp://sv2.ocean.xyz:3333...
 2026-04-27 14:29:15 [WARNING] Порт stratum2+tcp://sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
 2026-04-27 14:29:15 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=
+2026-04-27 15:33:40 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 15:33:40 [INFO] ============================================================
+2026-04-27 15:33:40 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:33:40 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 15:33:40 [WARNING] Исполняемый файл прокси не найден: /home/zhanibek/Downloads/Project/mining_stratum_v1-main/stratum2-proxy — сессия пропущена.
+2026-04-27 15:33:40 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 15:33:40 [INFO] ============================================================
+2026-04-27 15:33:40 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:33:40 [INFO] Проверка доступности us-east.lincoin.com:3336...
+2026-04-27 15:33:45 [WARNING] Порт us-east.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-04-27 15:33:45 [INFO] [Skip] BTC | stratum2+tcp://us-east.lincoin.com:3336 | pool=155.138.131.75 | duration=
+2026-04-27 15:33:45 [INFO] ============================================================
+2026-04-27 15:33:45 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:33:45 [INFO] Проверка доступности sv2.ocean.xyz:3333...
+2026-04-27 15:33:45 [WARNING] Порт sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
+2026-04-27 15:33:45 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=
+2026-04-27 15:59:10 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 15:59:10 [INFO] ============================================================
+2026-04-27 15:59:10 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:59:10 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 15:59:10 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy --sv2-pool stratum2+tcp://v2.stratum.braiins.com:3336
+2026-04-27 15:59:10 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=2. stderr:
+error: unexpected argument '--sv2-pool' found
+
+Usage: stratum2-proxy [OPTIONS]
+
+For more information, try '--help'.
+2026-04-27 15:59:10 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 15:59:10 [INFO] ============================================================
+2026-04-27 15:59:10 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:59:10 [INFO] Проверка доступности us-east.lincoin.com:3336...
+2026-04-27 15:59:15 [WARNING] Порт us-east.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-04-27 15:59:15 [INFO] [Skip] BTC | stratum2+tcp://us-east.lincoin.com:3336 | pool=155.138.131.75 | duration=
+2026-04-27 15:59:15 [INFO] ============================================================
+2026-04-27 15:59:15 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 15:59:16 [INFO] Проверка доступности sv2.ocean.xyz:3333...
+2026-04-27 15:59:16 [WARNING] Порт sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
+2026-04-27 15:59:16 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=
+2026-04-27 16:07:22 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 16:07:22 [INFO] ============================================================
+2026-04-27 16:07:22 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:07:22 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:07:22 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:07:22 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `upstreams``
+2026-04-27 16:07:22 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:07:22 [INFO] ============================================================
+2026-04-27 16:07:22 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:07:22 [INFO] Проверка доступности us-east.lincoin.com:3336...
+2026-04-27 16:07:27 [WARNING] Порт us-east.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-04-27 16:07:27 [INFO] [Skip] BTC | stratum2+tcp://us-east.lincoin.com:3336 | pool=155.138.131.75 | duration=
+2026-04-27 16:07:27 [INFO] ============================================================
+2026-04-27 16:07:27 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:07:27 [INFO] Проверка доступности sv2.ocean.xyz:3333...
+2026-04-27 16:07:27 [WARNING] Порт sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
+2026-04-27 16:07:27 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=
+2026-04-27 16:12:25 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 16:12:25 [INFO] ============================================================
+2026-04-27 16:12:25 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:12:25 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:12:25 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:12:25 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `user_identity``
+2026-04-27 16:12:25 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:12:25 [INFO] ============================================================
+2026-04-27 16:12:25 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:12:25 [INFO] Проверка доступности us-east.lincoin.com:3336...
+2026-04-27 16:12:30 [WARNING] Порт us-east.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-04-27 16:12:30 [INFO] [Skip] BTC | stratum2+tcp://us-east.lincoin.com:3336 | pool=155.138.131.75 | duration=
+2026-04-27 16:12:30 [INFO] ============================================================
+2026-04-27 16:12:30 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:12:30 [INFO] Проверка доступности sv2.ocean.xyz:3333...
+2026-04-27 16:12:30 [WARNING] Порт sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
+2026-04-27 16:12:30 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=
+2026-04-27 16:17:56 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:17:56 [INFO] ============================================================
+2026-04-27 16:17:56 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:17:56 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:17:56 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:17:56 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `user_identity``
+2026-04-27 16:17:56 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:20:44 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:20:44 [INFO] ============================================================
+2026-04-27 16:20:44 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:20:44 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:20:44 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:20:44 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `downstream_difficulty_config``
+2026-04-27 16:20:44 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:26:08 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:26:08 [INFO] ============================================================
+2026-04-27 16:26:08 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:26:08 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:26:08 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:26:08 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `enable_vardiff``
+2026-04-27 16:26:08 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:31:06 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:31:06 [INFO] ============================================================
+2026-04-27 16:31:06 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:31:06 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:31:06 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:31:06 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:31:06 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:36:18 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:36:18 [INFO] ============================================================
+2026-04-27 16:36:18 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:36:18 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:36:18 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:36:18 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:36:18 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:44:45 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:44:45 [INFO] ============================================================
+2026-04-27 16:44:45 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:44:45 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:44:45 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:44:45 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:44:45 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:48:02 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:48:02 [INFO] ============================================================
+2026-04-27 16:48:02 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:48:02 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:48:02 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:48:02 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:48:02 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:54:56 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:54:56 [INFO] ============================================================
+2026-04-27 16:54:56 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:54:56 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:54:56 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:54:56 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:54:56 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:55:09 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:55:09 [INFO] ============================================================
+2026-04-27 16:55:09 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:55:09 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:55:09 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:55:09 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:55:09 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 16:58:46 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 16:58:46 [INFO] ============================================================
+2026-04-27 16:58:46 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 16:58:46 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 16:58:46 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 16:58:46 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 16:58:46 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 17:02:31 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 17:02:31 [INFO] ============================================================
+2026-04-27 17:02:31 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 17:02:31 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 17:02:31 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 17:02:31 [CRITICAL] Процесс 'stratum2-proxy' завершился сразу после старта, code=1. stderr:
+Translator proxy config error: Bad `config` TOML deserialize: `missing field `job_keepalive_interval_secs``
+2026-04-27 17:02:31 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=0
+2026-04-27 17:05:44 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 17:05:44 [INFO] ============================================================
+2026-04-27 17:05:44 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 17:05:44 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 17:05:44 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 17:05:46 [INFO] Прокси 'stratum2-proxy' запущен, PID=81814
+2026-04-27 17:05:46 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-04-27 17:05:46 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://127.0.0.1:3333 -u 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 17:05:48 [INFO] Майнер 'xmrig' запущен, PID=81869
+2026-04-27 17:05:48 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=
+2026-04-27 17:05:53 [INFO] Получен сигнал 2 — завершение диспетчера...
+2026-04-27 17:05:53 [INFO] Завершение процесса 'xmrig' (PID=81869)...
+2026-04-27 17:05:53 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 17:05:53 [INFO] Завершение процесса 'stratum2-proxy' (PID=81814)...
+2026-04-27 17:05:53 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-04-27 17:06:24 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 17:06:24 [INFO] ============================================================
+2026-04-27 17:06:24 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 17:06:25 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 17:06:26 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 17:06:28 [INFO] Прокси 'stratum2-proxy' запущен, PID=82158
+2026-04-27 17:06:30 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-04-27 17:06:30 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://127.0.0.1:3333 -u 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 17:06:32 [INFO] Майнер 'xmrig' запущен, PID=82212
+2026-04-27 17:06:32 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=
+2026-04-27 17:06:52 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 17:07:02 [WARNING] Процесс майнера неожиданно завершился.
+2026-04-27 17:07:02 [INFO] Завершение процесса 'xmrig' (PID=82212)...
+2026-04-27 17:07:02 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 17:07:02 [INFO] Завершение процесса 'stratum2-proxy' (PID=82158)...
+2026-04-27 17:07:02 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-04-27 17:07:02 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=35.5
+2026-04-27 17:07:02 [INFO] Cooldown 30 сек...

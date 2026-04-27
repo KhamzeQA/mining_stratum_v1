@@ -25,6 +25,21 @@ def _minimal_config() -> dict:
 def test_validate_config_ok() -> None:
     cfg = _minimal_config()
     validate_config(cfg)
+    assert cfg["pools"][0]["protocol"] == "stratum_v1"
+
+
+def test_validate_config_accepts_stratum_v2_protocol() -> None:
+    cfg = _minimal_config()
+    cfg["pools"][0]["protocol"] = "stratum_v2"
+    cfg["pools"][0]["url"] = "stratum2+tcp://v2.stratum.braiins.com:3336"
+    validate_config(cfg)
+
+
+def test_validate_config_rejects_unknown_protocol() -> None:
+    cfg = _minimal_config()
+    cfg["pools"][0]["protocol"] = "stratum_v3"
+    with pytest.raises(ValueError):
+        validate_config(cfg)
 
 
 def test_validate_config_missing_section() -> None:

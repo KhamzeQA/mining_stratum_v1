@@ -38,7 +38,7 @@ class Dispatcher:
 
     def _handle_signal(self, signum: int, frame: Any) -> None:
         logging.info("Получен сигнал %d — завершение диспетчера...", signum)
-        if self.current_miner and self.current_miner.is_alive():
+        if self.current_miner:
             self.current_miner.stop()
         sys.exit(0)
 
@@ -139,9 +139,10 @@ class Dispatcher:
         actual_dst_ip: Optional[str] = None
         actual_dst_port: Optional[int] = None
 
-        if miner.pid and not self.dry_run:
+        network_pid = miner.network_pid
+        if network_pid and not self.dry_run:
             src_ip, src_port, actual_dst_ip, actual_dst_port = self.net.poll_miner_connections(
-                miner.pid,
+                network_pid,
                 host,
                 port,
                 attempts=CONN_POLL_ATTEMPTS,

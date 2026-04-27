@@ -224,3 +224,15 @@ pools:
   #   wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777"
   #   password: "x"
   #   miner: lolminer
+
+  # # =================================================================
+  # # 5. STRATUM V2 ЧЕРЕЗ ЛОКАЛЬНЫЙ TRANSLATION PROXY
+  # # =================================================================
+  #
+  # - name: Stratum_V2_Braiins_BTC
+  #   coin: BTC
+  #   protocol: stratum_v2
+  #   url: "stratum2+tcp://v2.stratum.braiins.com:3336"
+  #   wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
+  #   password: "x"
+  #   miner: xmrig

@@ -15,6 +15,12 @@ def test_parse_pool_url_with_scheme() -> None:
     assert port == 3333
 
 
+def test_parse_pool_url_with_stratum2_scheme() -> None:
+    host, port = parse_pool_url("stratum2+tcp://v2.stratum.braiins.com:3336")
+    assert host == "v2.stratum.braiins.com"
+    assert port == 3336
+
+
 def test_parse_pool_url_invalid() -> None:
     with pytest.raises(ValueError):
         parse_pool_url("invalid_url_without_port")

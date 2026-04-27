@@ -4,7 +4,7 @@
 
 dispatcher:
 
-  mining_duration: 3
+  mining_duration: 2
   cooldown_period: 0.5
   loop: false
   log_format: csv
@@ -224,23 +224,9 @@ pools:
   # Braiins Pool (Создатели стандарта Stratum V2). Главный сервер.
   - name: Stratum_V2_Braiins_BTC
     coin: BTC
+    protocol: stratum_v2
     url: "stratum2+tcp://v2.stratum.braiins.com:3336"
     wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
     password: "x"
     miner: xmrig
 
-  # Lincoin Pool (Один из крупнейших пулов с нативной поддержкой V2).
-  - name: Stratum_V2_Lincoin_BTC
-    coin: BTC
-    url: "stratum2+tcp://us-east.lincoin.com:3336"
-    wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
-    password: "x"
-    miner: xmrig
-
-  # Ocean Pool (Пул нового поколения, поддерживающий децентрализацию шаблонов блоков V2)
-  - name: Stratum_V2_Ocean_BTC
-    coin: BTC
-    url: "stratum2+tcp://sv2.ocean.xyz:3333"
-    wallet: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.test_sv2"
-    password: "x"
-    miner: xmrig

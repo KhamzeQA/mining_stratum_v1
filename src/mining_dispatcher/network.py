@@ -13,7 +13,7 @@ from .constants import CONN_POLL_ATTEMPTS, CONN_POLL_INTERVAL
 
 def parse_pool_url(url: str) -> Tuple[str, int]:
     clean = url
-    for scheme in ("stratum+tcp://", "stratum+ssl://", "stratum://", "tcp://"):
+    for scheme in ("stratum2+tcp://", "stratum+tcp://", "stratum+ssl://", "stratum://", "tcp://"):
         if clean.lower().startswith(scheme):
             clean = clean[len(scheme) :]
             break

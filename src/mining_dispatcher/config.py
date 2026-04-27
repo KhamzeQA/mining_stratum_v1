@@ -6,6 +6,8 @@ from typing import Any, Dict
 
 import yaml
 
+SUPPORTED_POOL_PROTOCOLS = {"stratum_v1", "stratum_v2"}
+
 
 def load_config(path: str | Path) -> Dict[str, Any]:
     config_path = Path(path)
@@ -32,6 +34,12 @@ def validate_config(cfg: Dict[str, Any]) -> None:
         for key in ("name", "coin", "url", "wallet", "miner"):
             if key not in pool:
                 raise ValueError(f"Пул #{i} не содержит обязательного поля '{key}'")
+        protocol = pool.setdefault("protocol", "stratum_v1")
+        if protocol not in SUPPORTED_POOL_PROTOCOLS:
+            raise ValueError(
+                f"Пул '{pool['name']}': неподдерживаемый protocol='{protocol}'. "
+                f"Допустимые значения: {sorted(SUPPORTED_POOL_PROTOCOLS)}"
+            )
         if pool["miner"] not in cfg["miners"]:
             raise ValueError(
                 f"Пул '{pool['name']}': майнер '{pool['miner']}' "

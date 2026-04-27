@@ -1,0 +1,20 @@
+{
+	"_comment1" : "Any long-format command line argument ",
+	"_comment2" : "may be used in this JSON configuration file",
+
+	"api-bind" : "127.0.0.1:4048",
+	"api-remote": false,
+
+	"url" : "stratum+tcp://mine.evepool.pw:7148",
+	"user" : "rin1q72ggftxazz9p9nhm8d36xrf3qqy0myd7lf4ag4.test",
+	"pass" : "x",
+
+	"algo" : "rinhash",
+
+	"benchmark" : false,
+	"debug" : false,
+	"protocol": false,
+	"quiet" : false,
+	"max-temp": 90,
+	"retries": 5
+}
