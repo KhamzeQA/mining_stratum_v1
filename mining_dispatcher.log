@@ -1389,3 +1389,477 @@ ValueError: Майнер 'xmrig' не поддерживает монету 'BTC
 2026-03-03 15:15:55 [INFO] Майнер 'xmrig' остановлен.
 2026-03-03 15:15:55 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=60.0
 2026-03-03 15:15:55 [INFO] Cooldown 6 сек...
+2026-03-26 16:32:35 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 1 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-26 16:32:35 [INFO] ============================================================
+2026-03-26 16:32:35 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-26 16:32:35 [INFO] Проверка доступности etc.2miners.com:1010...
+2026-03-26 16:32:35 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-26 16:32:35 [ERROR] Ошибка запуска майнера 'trex': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe'
+2026-03-26 16:32:35 [INFO] [Error] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=0
+2026-03-26 16:32:35 [INFO] ============================================================
+2026-03-26 16:32:35 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-26 16:32:35 [INFO] Проверка доступности kp.unmineable.com:3333...
+2026-03-26 16:32:35 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-26 16:32:35 [ERROR] Ошибка запуска майнера 'trex': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe'
+2026-03-26 16:32:35 [INFO] [Error] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=0
+2026-03-26 16:32:35 [INFO] ============================================================
+2026-03-26 16:32:35 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-26 16:32:35 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-03-26 16:32:36 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-26 16:32:36 [ERROR] Ошибка запуска майнера 'lolminer': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe'
+2026-03-26 16:32:36 [INFO] [Error] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=0
+2026-03-26 16:32:36 [INFO] ============================================================
+2026-03-26 16:32:36 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-26 16:32:36 [INFO] Проверка доступности pool.supportxmr.com:5555...
+2026-03-26 16:32:36 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:32:36 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-03-26 16:32:36 [INFO] [Error] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=0
+2026-03-26 16:32:36 [INFO] ============================================================
+2026-03-26 16:32:36 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-26 16:32:36 [INFO] Проверка доступности rvn.hiveon.com:8888...
+2026-03-26 16:32:36 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-26 16:32:36 [ERROR] Ошибка запуска майнера 'trex': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/trex/t-rex.exe'
+2026-03-26 16:32:36 [INFO] [Error] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=0
+2026-03-26 16:32:36 [INFO] ============================================================
+2026-03-26 16:32:36 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-03-26 16:32:36 [INFO] Проверка доступности rx.unmineable.com:80...
+2026-03-26 16:32:36 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:32:36 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-03-26 16:32:36 [INFO] [Error] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=0
+2026-03-26 16:32:36 [INFO] ============================================================
+2026-03-26 16:32:36 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-26 16:32:37 [INFO] Проверка доступности etc.poolbinance.com:443...
+2026-03-26 16:32:37 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-03-26 16:32:37 [ERROR] Ошибка запуска майнера 'lolminer': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe'
+2026-03-26 16:32:37 [INFO] [Error] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=0
+2026-03-26 16:32:37 [INFO] ============================================================
+2026-03-26 16:32:37 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-26 16:32:37 [INFO] Проверка доступности etc.poolbinance.com:25...
+2026-03-26 16:32:37 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe --algo ETCHASH --pool stratum+tcp://etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-03-26 16:32:37 [ERROR] Ошибка запуска майнера 'lolminer': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/lolminer/1.93/lolMiner.exe'
+2026-03-26 16:32:37 [INFO] [Error] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=0
+2026-03-26 16:32:37 [INFO] ============================================================
+2026-03-26 16:32:37 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-26 16:32:37 [INFO] Проверка доступности pool.supportxmr.com:443...
+2026-03-26 16:32:37 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:32:37 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-03-26 16:32:37 [INFO] [Error] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=0
+2026-03-26 16:32:37 [INFO] ============================================================
+2026-03-26 16:32:37 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-03-26 16:32:37 [INFO] Проверка доступности stratum+tls://kp.unmineable.com:443...
+2026-03-26 16:32:37 [WARNING] Порт stratum+tls://kp.unmineable.com:443 недоступен — пропускаем сессию.
+2026-03-26 16:32:37 [INFO] [Skip] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=
+2026-03-26 16:32:37 [INFO] ============================================================
+2026-03-26 16:32:37 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-26 16:32:37 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200...
+2026-03-26 16:32:37 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:32:37 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-03-26 16:32:37 [INFO] [Error] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=0
+2026-03-26 16:32:37 [INFO] ============================================================
+2026-03-26 16:32:37 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-03-26 16:32:37 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443...
+2026-03-26 16:32:37 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:32:37 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-03-26 16:32:37 [INFO] [Error] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=0
+2026-03-26 16:34:21 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 4 мин | Cooldown: 0 мин | Пулов: 12
+2026-03-26 16:34:21 [INFO] ============================================================
+2026-03-26 16:34:21 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-03-26 16:34:21 [INFO] Проверка доступности etc.2miners.com:1010...
+2026-03-26 16:34:21 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-03-26 16:34:21 [INFO] Майнер 'trex' запущен, PID=39173
+2026-03-26 16:34:21 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.124.98 | duration=
+2026-03-26 16:34:25 [INFO] TCP-соединение: 192.168.0.13:32990 -> 141.95.124.98:1010
+2026-03-26 16:38:21 [INFO] Завершение майнера 'trex' (PID=39173)...
+2026-03-26 16:38:23 [INFO] Майнер 'trex' остановлен.
+2026-03-26 16:38:23 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.98 | duration=240.0
+2026-03-26 16:38:23 [INFO] Cooldown 30 сек...
+2026-03-26 16:38:53 [INFO] ============================================================
+2026-03-26 16:38:53 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-03-26 16:38:53 [INFO] Проверка доступности kp.unmineable.com:3333...
+2026-03-26 16:38:53 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-03-26 16:38:53 [INFO] Майнер 'trex' запущен, PID=41918
+2026-03-26 16:38:53 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-03-26 16:38:55 [INFO] TCP-соединение: 192.168.0.13:33182 -> 159.223.72.70:3333
+2026-03-26 16:42:53 [INFO] Завершение майнера 'trex' (PID=41918)...
+2026-03-26 16:42:54 [INFO] Майнер 'trex' остановлен.
+2026-03-26 16:42:54 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=240.0
+2026-03-26 16:42:54 [INFO] Cooldown 30 сек...
+2026-03-26 16:43:24 [INFO] ============================================================
+2026-03-26 16:43:24 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-03-26 16:43:24 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-03-26 16:43:24 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool stratum+tcp://etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-03-26 16:43:24 [INFO] Майнер 'lolminer' запущен, PID=44400
+2026-03-26 16:43:24 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-03-26 16:43:26 [INFO] TCP-соединение: 192.168.0.13:33734 -> 65.109.39.107:4444
+2026-03-26 16:47:24 [INFO] Завершение майнера 'lolminer' (PID=44400)...
+2026-03-26 16:47:29 [WARNING] Процесс PID=44400 принудительно завершён.
+2026-03-26 16:47:29 [INFO] Майнер 'lolminer' остановлен.
+2026-03-26 16:47:29 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=240.0
+2026-03-26 16:47:29 [INFO] Cooldown 30 сек...
+2026-03-26 16:47:59 [INFO] ============================================================
+2026-03-26 16:47:59 [INFO] Сессия: stratum_v1_5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-03-26 16:48:00 [INFO] Проверка доступности pool.supportxmr.com:5555...
+2026-03-26 16:48:00 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-03-26 16:48:00 [INFO] Майнер 'xmrig' запущен, PID=47266
+2026-03-26 16:48:00 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=141.94.96.144 | duration=
+2026-03-26 16:48:02 [INFO] TCP-соединение: 192.168.0.13:40364 -> 141.94.96.195:5555
+2026-03-26 16:52:00 [INFO] Завершение майнера 'xmrig' (PID=47266)...
+2026-03-26 16:52:00 [INFO] Майнер 'xmrig' остановлен.
+2026-03-26 16:52:00 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=141.94.96.195 | duration=240.0
+2026-03-26 16:52:00 [INFO] Cooldown 30 сек...
+2026-03-26 16:52:30 [INFO] ============================================================
+2026-03-26 16:52:30 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-03-26 16:52:30 [INFO] Проверка доступности rvn.hiveon.com:8888...
+2026-03-26 16:52:30 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-03-26 16:52:30 [INFO] Майнер 'trex' запущен, PID=49663
+2026-03-26 16:52:30 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=
+2026-03-26 16:52:32 [INFO] TCP-соединение: 192.168.0.13:50460 -> 65.108.142.55:8888
+2026-03-26 16:54:38 [INFO] Получен сигнал 2 — завершение диспетчера...
+2026-03-26 16:54:38 [INFO] Завершение майнера 'trex' (PID=49663)...
+2026-03-26 16:54:39 [INFO] Майнер 'trex' остановлен.
+2026-04-27 11:29:27 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:29:27 [INFO] ============================================================
+2026-04-27 11:29:27 [INFO] Сессия: Stratum_XMR_SupportXMR_TCP | Монета: XMR | Майнер: xmrig
+2026-04-27 11:29:27 [INFO] Проверка доступности pool.supportxmr.com:3333...
+2026-04-27 11:29:27 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe -o stratum+tcp://pool.supportxmr.com:3333 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 11:29:27 [ERROR] Ошибка запуска майнера 'xmrig': [Errno 13] Permission denied: '/home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners/xmrig/xmrig.exe'
+2026-04-27 11:29:27 [INFO] [Error] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=0
+2026-04-27 11:34:11 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:34:11 [INFO] ============================================================
+2026-04-27 11:34:11 [INFO] Сессия: Stratum_XMR_SupportXMR_TCP | Монета: XMR | Майнер: xmrig
+2026-04-27 11:34:11 [INFO] Проверка доступности pool.supportxmr.com:3333...
+2026-04-27 11:34:11 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://pool.supportxmr.com:3333 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 11:34:11 [INFO] Майнер 'xmrig' запущен, PID=24825
+2026-04-27 11:34:11 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=
+2026-04-27 11:34:13 [INFO] TCP-соединение: 10.112.187.21:41442 -> 107.178.98.234:3333
+2026-04-27 11:36:11 [INFO] Завершение майнера 'xmrig' (PID=24825)...
+2026-04-27 11:36:11 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 11:36:11 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=120.0
+2026-04-27 11:36:11 [INFO] Cooldown 30 сек...
+2026-04-27 11:37:49 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:37:49 [INFO] ============================================================
+2026-04-27 11:37:49 [INFO] Сессия: Stratum_RVN_2Miners_TCP | Монета: RVN | Майнер: trex
+2026-04-27 11:37:50 [INFO] Проверка доступности rvn.2miners.com:6060...
+2026-04-27 11:37:50 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.2miners.com:6060 -u RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn -p x
+2026-04-27 11:37:50 [INFO] Майнер 'trex' запущен, PID=25428
+2026-04-27 11:37:50 [INFO] [Start] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=51.89.99.172 | duration=
+2026-04-27 11:37:52 [INFO] TCP-соединение: 10.112.187.21:45904 -> 51.89.99.172:6060
+2026-04-27 11:39:50 [INFO] Завершение майнера 'trex' (PID=25428)...
+2026-04-27 11:39:51 [INFO] Майнер 'trex' остановлен.
+2026-04-27 11:39:51 [INFO] [Stop] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=51.89.99.172 | duration=120.0
+2026-04-27 11:39:51 [INFO] Cooldown 30 сек...
+2026-04-27 11:43:20 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:43:20 [INFO] ============================================================
+2026-04-27 11:43:20 [INFO] Сессия: Stratum_BTC_Nicehash_Port80 | Монета: XMR | Майнер: xmrig
+2026-04-27 11:43:20 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:80...
+2026-04-27 11:43:20 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://randomxmonero.auto.nicehash.com:80 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 11:43:20 [INFO] Майнер 'xmrig' запущен, PID=26136
+2026-04-27 11:43:20 [INFO] [Start] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=
+2026-04-27 11:43:40 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 11:45:20 [INFO] Завершение майнера 'xmrig' (PID=26136)...
+2026-04-27 11:45:20 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 11:45:20 [INFO] [Stop] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=120.0
+2026-04-27 11:45:20 [INFO] Cooldown 12 сек...
+2026-04-27 11:48:41 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:48:41 [INFO] ============================================================
+2026-04-27 11:48:41 [INFO] Сессия: Stratum_RVN_2Miners_Port80 | Монета: RVN | Майнер: trex
+2026-04-27 11:48:41 [INFO] Проверка доступности rvn.2miners.com:80...
+2026-04-27 11:48:41 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.2miners.com:80 -u RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_80 -p x
+2026-04-27 11:48:41 [INFO] Майнер 'trex' запущен, PID=26997
+2026-04-27 11:48:41 [INFO] [Start] RVN | stratum+tcp://rvn.2miners.com:80 | pool=141.95.34.186 | duration=
+2026-04-27 11:49:01 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 11:50:41 [INFO] Завершение майнера 'trex' (PID=26997)...
+2026-04-27 11:50:42 [INFO] Майнер 'trex' остановлен.
+2026-04-27 11:50:42 [INFO] [Stop] RVN | stratum+tcp://rvn.2miners.com:80 | pool=141.95.34.186 | duration=120.0
+2026-04-27 11:50:42 [INFO] Cooldown 12 сек...
+2026-04-27 11:51:28 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:51:28 [INFO] ============================================================
+2026-04-27 11:51:28 [INFO] Сессия: Stratum_ETC_2Miners_SSL | Монета: ETC | Майнер: lolminer
+2026-04-27 11:51:28 [INFO] Проверка доступности etc.2miners.com:11010...
+2026-04-27 11:51:28 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool stratum+ssl://etc.2miners.com:11010 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl
+2026-04-27 11:51:28 [INFO] Майнер 'lolminer' запущен, PID=27445
+2026-04-27 11:51:28 [INFO] [Start] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.34.186 | duration=
+2026-04-27 11:51:30 [INFO] TCP-соединение: 10.112.187.21:38796 -> 141.95.34.44:11010
+2026-04-27 11:53:28 [INFO] Завершение майнера 'lolminer' (PID=27445)...
+2026-04-27 11:53:33 [WARNING] Процесс PID=27445 принудительно завершён.
+2026-04-27 11:53:33 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 11:53:33 [INFO] [Stop] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.34.44 | duration=120.0
+2026-04-27 11:53:33 [INFO] Cooldown 12 сек...
+2026-04-27 11:54:05 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:54:05 [INFO] ============================================================
+2026-04-27 11:54:05 [INFO] Сессия: Stratum_Dual_Ezil_ETC_ZIL | Монета: ETC | Майнер: lolminer
+2026-04-27 11:54:05 [INFO] Проверка доступности eu.ezil.me:4444...
+2026-04-27 11:54:05 [WARNING] Порт eu.ezil.me:4444 недоступен — пропускаем сессию.
+2026-04-27 11:54:05 [INFO] [Skip] ETC | stratum+tcp://eu.ezil.me:4444 | pool=N/A | duration=
+2026-04-27 11:56:59 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 11:56:59 [INFO] ============================================================
+2026-04-27 11:56:59 [INFO] Сессия: Stratum_Dual_K1Pool_ETC_ZIL | Монета: ETC | Майнер: lolminer
+2026-04-27 11:56:59 [INFO] Проверка доступности eu.etc.k1pool.com:3821...
+2026-04-27 11:56:59 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool stratum+tcp://eu.etc.k1pool.com:3821 --user KrcwTAKUocWPopbeBHrC2QN3AmMHVNqUh53.test_dual_k1
+2026-04-27 11:56:59 [INFO] Майнер 'lolminer' запущен, PID=28432
+2026-04-27 11:56:59 [INFO] [Start] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=
+2026-04-27 11:57:01 [INFO] TCP-соединение: 10.112.187.21:56916 -> 135.125.8.177:3821
+2026-04-27 11:58:59 [INFO] Завершение майнера 'lolminer' (PID=28432)...
+2026-04-27 11:59:04 [WARNING] Процесс PID=28432 принудительно завершён.
+2026-04-27 11:59:04 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 11:59:04 [INFO] [Stop] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=120.0
+2026-04-27 11:59:04 [INFO] Cooldown 12 сек...
+2026-04-27 12:00:01 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:00:01 [INFO] ============================================================
+2026-04-27 12:00:01 [INFO] Сессия: Stratum_ALPH_HeroMiners_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:00:02 [INFO] Проверка доступности alephium.herominers.com:1190...
+2026-04-27 12:00:07 [WARNING] Порт alephium.herominers.com:1190 недоступен — пропускаем сессию.
+2026-04-27 12:00:07 [INFO] [Skip] ALPH | stratum+tcp://alephium.herominers.com:1190 | pool=157.90.143.31 | duration=
+2026-04-27 12:01:50 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:01:50 [INFO] ============================================================
+2026-04-27 12:01:50 [INFO] Сессия: Stratum_ALPH_Kryptex_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:01:50 [INFO] Проверка доступности alph.kryptex.network:7777...
+2026-04-27 12:01:50 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALPH --pool stratum+tcp://alph.kryptex.network:7777 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777
+2026-04-27 12:01:50 [INFO] Майнер 'lolminer' запущен, PID=29212
+2026-04-27 12:01:50 [INFO] [Start] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=
+2026-04-27 12:02:10 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:02:13 [INFO] Получен сигнал 2 — завершение диспетчера...
+2026-04-27 12:02:19 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:02:19 [INFO] ============================================================
+2026-04-27 12:02:19 [INFO] Сессия: Stratum_ALPH_Kryptex_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:02:19 [INFO] Проверка доступности alph.kryptex.network:7777...
+2026-04-27 12:02:19 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALPH --pool stratum+tcp://alph.kryptex.network:7777 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777
+2026-04-27 12:02:19 [INFO] Майнер 'lolminer' запущен, PID=29361
+2026-04-27 12:02:19 [INFO] [Start] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=
+2026-04-27 12:02:39 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:02:49 [WARNING] Процесс майнера неожиданно завершился.
+2026-04-27 12:02:49 [INFO] Завершение майнера 'lolminer' (PID=29361)...
+2026-04-27 12:02:49 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:02:49 [INFO] [Stop] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=30.1
+2026-04-27 12:02:49 [INFO] Cooldown 12 сек...
+2026-04-27 12:03:31 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:03:31 [INFO] ============================================================
+2026-04-27 12:03:31 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:03:31 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:03:32 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALPH --pool stratum+tcp://pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:03:32 [INFO] Майнер 'lolminer' запущен, PID=29650
+2026-04-27 12:03:32 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 12:03:52 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:04:02 [WARNING] Процесс майнера неожиданно завершился.
+2026-04-27 12:04:02 [INFO] Завершение майнера 'lolminer' (PID=29650)...
+2026-04-27 12:04:02 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:04:02 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=30.1
+2026-04-27 12:04:02 [INFO] Cooldown 12 сек...
+2026-04-27 12:07:26 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:07:26 [INFO] ============================================================
+2026-04-27 12:07:26 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:07:26 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:07:27 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALPH --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:07:27 [INFO] Майнер 'lolminer' запущен, PID=30239
+2026-04-27 12:07:27 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 12:07:47 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:07:57 [WARNING] Процесс майнера неожиданно завершился.
+2026-04-27 12:07:57 [INFO] Завершение майнера 'lolminer' (PID=30239)...
+2026-04-27 12:07:57 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:07:57 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=30.1
+2026-04-27 12:07:57 [INFO] Cooldown 12 сек...
+2026-04-27 12:13:22 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:13:22 [INFO] ============================================================
+2026-04-27 12:13:22 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:13:22 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:13:22 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPHIUM --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:13:22 [INFO] Майнер 'lolminer' запущен, PID=30952
+2026-04-27 12:13:22 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 12:13:42 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:13:52 [WARNING] Процесс майнера неожиданно завершился.
+2026-04-27 12:13:52 [INFO] Завершение майнера 'lolminer' (PID=30952)...
+2026-04-27 12:13:52 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:13:52 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=30.1
+2026-04-27 12:13:52 [INFO] Cooldown 12 сек...
+2026-04-27 12:19:13 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:19:13 [INFO] ============================================================
+2026-04-27 12:19:13 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:19:13 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:19:13 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:19:13 [INFO] Майнер 'lolminer' запущен, PID=31862
+2026-04-27 12:19:13 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 12:19:15 [INFO] TCP-соединение: 10.112.187.21:35926 -> 91.98.46.142:3106
+2026-04-27 12:19:21 [INFO] Получен сигнал 2 — завершение диспетчера...
+2026-04-27 12:19:21 [INFO] Завершение майнера 'lolminer' (PID=31862)...
+2026-04-27 12:19:24 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:22:24 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:22:24 [INFO] ============================================================
+2026-04-27 12:22:24 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:22:24 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:22:24 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:22:24 [INFO] Майнер 'lolminer' запущен, PID=32194
+2026-04-27 12:22:24 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 12:22:26 [INFO] TCP-соединение: 10.112.187.21:45648 -> 5.189.201.156:3106
+2026-04-27 12:24:24 [INFO] Завершение майнера 'lolminer' (PID=32194)...
+2026-04-27 12:24:27 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:24:27 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=5.189.201.156 | duration=120.0
+2026-04-27 12:24:27 [INFO] Cooldown 12 сек...
+2026-04-27 12:25:17 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 1
+2026-04-27 12:25:17 [INFO] ============================================================
+2026-04-27 12:25:17 [INFO] Сессия: Stratum_ALPH_Kryptex_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:25:17 [INFO] Проверка доступности alph.kryptex.network:7777...
+2026-04-27 12:25:17 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool alph.kryptex.network:7777 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777
+2026-04-27 12:25:17 [INFO] Майнер 'lolminer' запущен, PID=32610
+2026-04-27 12:25:17 [INFO] [Start] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=
+2026-04-27 12:25:19 [INFO] TCP-соединение: 10.112.187.21:57274 -> 138.201.33.147:7777
+2026-04-27 12:27:17 [INFO] Завершение майнера 'lolminer' (PID=32610)...
+2026-04-27 12:27:20 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:27:20 [INFO] [Stop] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=120.0
+2026-04-27 12:27:20 [INFO] Cooldown 12 сек...
+2026-04-27 12:28:22 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 12:28:22 [INFO] ============================================================
+2026-04-27 12:28:22 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 12:28:22 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-04-27 12:28:22 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-04-27 12:28:22 [INFO] Майнер 'lolminer' запущен, PID=33080
+2026-04-27 12:28:22 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-04-27 12:28:24 [INFO] TCP-соединение: 10.112.187.21:54942 -> 65.109.39.107:4444
+2026-04-27 12:30:22 [INFO] Завершение майнера 'lolminer' (PID=33080)...
+2026-04-27 12:30:27 [WARNING] Процесс PID=33080 принудительно завершён.
+2026-04-27 12:30:27 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:30:27 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=120.0
+2026-04-27 12:30:27 [INFO] Cooldown 30 сек...
+2026-04-27 12:30:57 [INFO] ============================================================
+2026-04-27 12:30:57 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 12:30:57 [INFO] Проверка доступности etc.poolbinance.com:443...
+2026-04-27 12:30:58 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-04-27 12:30:58 [INFO] Майнер 'lolminer' запущен, PID=33387
+2026-04-27 12:30:58 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=
+2026-04-27 12:31:00 [INFO] TCP-соединение: 10.112.187.21:38660 -> 75.2.79.211:443
+2026-04-27 12:31:54 [INFO] Получен сигнал 2 — завершение диспетчера...
+2026-04-27 12:31:54 [INFO] Завершение майнера 'lolminer' (PID=33387)...
+2026-04-27 12:31:59 [WARNING] Процесс PID=33387 принудительно завершён.
+2026-04-27 12:31:59 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:32:32 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 12:32:32 [INFO] ============================================================
+2026-04-27 12:32:32 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 12:32:32 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-04-27 12:32:32 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-04-27 12:32:32 [INFO] Майнер 'lolminer' запущен, PID=33674
+2026-04-27 12:32:32 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-04-27 12:32:34 [INFO] TCP-соединение: 10.112.187.21:51456 -> 65.109.39.107:4444
+2026-04-27 12:34:32 [INFO] Завершение майнера 'lolminer' (PID=33674)...
+2026-04-27 12:34:37 [WARNING] Процесс PID=33674 принудительно завершён.
+2026-04-27 12:34:37 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:34:37 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=120.0
+2026-04-27 12:34:37 [INFO] Cooldown 30 сек...
+2026-04-27 12:35:07 [INFO] ============================================================
+2026-04-27 12:35:07 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 12:35:07 [INFO] Проверка доступности etc.poolbinance.com:443...
+2026-04-27 12:35:07 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-04-27 12:35:07 [INFO] Майнер 'lolminer' запущен, PID=33957
+2026-04-27 12:35:07 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=
+2026-04-27 12:35:09 [INFO] TCP-соединение: 10.112.187.21:59642 -> 75.2.79.211:443
+2026-04-27 12:37:07 [INFO] Завершение майнера 'lolminer' (PID=33957)...
+2026-04-27 12:37:12 [WARNING] Процесс PID=33957 принудительно завершён.
+2026-04-27 12:37:12 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:37:12 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=75.2.79.211 | duration=120.0
+2026-04-27 12:37:12 [INFO] Cooldown 30 сек...
+2026-04-27 12:37:42 [INFO] ============================================================
+2026-04-27 12:37:42 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 12:37:43 [INFO] Проверка доступности etc.poolbinance.com:25...
+2026-04-27 12:37:43 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-04-27 12:37:43 [INFO] Майнер 'lolminer' запущен, PID=34273
+2026-04-27 12:37:43 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=
+2026-04-27 12:37:45 [INFO] TCP-соединение: 10.112.187.21:35488 -> 99.83.144.230:25
+2026-04-27 12:39:43 [INFO] Завершение майнера 'lolminer' (PID=34273)...
+2026-04-27 12:39:48 [WARNING] Процесс PID=34273 принудительно завершён.
+2026-04-27 12:39:48 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:39:48 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=99.83.144.230 | duration=120.0
+2026-04-27 12:39:48 [INFO] Cooldown 30 сек...
+2026-04-27 12:42:11 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 3 мин | Cooldown: 0 мин | Пулов: 7
+2026-04-27 12:42:11 [INFO] ============================================================
+2026-04-27 12:42:11 [INFO] Сессия: Stratum_XMR_SupportXMR_TCP | Монета: XMR | Майнер: xmrig
+2026-04-27 12:42:11 [INFO] Проверка доступности pool.supportxmr.com:3333...
+2026-04-27 12:42:11 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://pool.supportxmr.com:3333 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr_3333 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 12:42:11 [INFO] Майнер 'xmrig' запущен, PID=34864
+2026-04-27 12:42:11 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=
+2026-04-27 12:42:13 [INFO] TCP-соединение: 10.112.187.21:38082 -> 107.178.98.234:3333
+2026-04-27 12:45:11 [INFO] Завершение майнера 'xmrig' (PID=34864)...
+2026-04-27 12:45:11 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 12:45:11 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=180.0
+2026-04-27 12:45:11 [INFO] Cooldown 30 сек...
+2026-04-27 12:45:41 [INFO] ============================================================
+2026-04-27 12:45:41 [INFO] Сессия: Stratum_RVN_2Miners_TCP | Монета: RVN | Майнер: trex
+2026-04-27 12:45:41 [INFO] Проверка доступности rvn.2miners.com:6060...
+2026-04-27 12:45:41 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.2miners.com:6060 -u RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn_6060 -p x
+2026-04-27 12:45:41 [INFO] Майнер 'trex' запущен, PID=35207
+2026-04-27 12:45:41 [INFO] [Start] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=141.95.34.186 | duration=
+2026-04-27 12:45:43 [INFO] TCP-соединение: 10.112.187.21:57878 -> 51.89.99.172:6060
+2026-04-27 12:48:41 [INFO] Завершение майнера 'trex' (PID=35207)...
+2026-04-27 12:48:42 [INFO] Майнер 'trex' остановлен.
+2026-04-27 12:48:42 [INFO] [Stop] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=51.89.99.172 | duration=180.0
+2026-04-27 12:48:42 [INFO] Cooldown 30 сек...
+2026-04-27 12:49:12 [INFO] ============================================================
+2026-04-27 12:49:12 [INFO] Сессия: Stratum_BTC_Nicehash_Port80 | Монета: XMR | Майнер: xmrig
+2026-04-27 12:49:12 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:80...
+2026-04-27 12:49:12 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://randomxmonero.auto.nicehash.com:80 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 12:49:12 [INFO] Майнер 'xmrig' запущен, PID=35635
+2026-04-27 12:49:12 [INFO] [Start] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=
+2026-04-27 12:49:33 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 12:52:12 [INFO] Завершение майнера 'xmrig' (PID=35635)...
+2026-04-27 12:52:12 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 12:52:12 [INFO] [Stop] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=180.0
+2026-04-27 12:52:12 [INFO] Cooldown 30 сек...
+2026-04-27 12:52:43 [INFO] ============================================================
+2026-04-27 12:52:43 [INFO] Сессия: Stratum_ETC_2Miners_SSL | Монета: ETC | Майнер: lolminer
+2026-04-27 12:52:48 [INFO] Проверка доступности etc.2miners.com:11010...
+2026-04-27 12:52:48 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.2miners.com:11010 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl
+2026-04-27 12:52:48 [INFO] Майнер 'lolminer' запущен, PID=36036
+2026-04-27 12:52:48 [INFO] [Start] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.124.99 | duration=
+2026-04-27 12:52:50 [INFO] TCP-соединение: 10.112.187.21:39468 -> 141.95.34.44:11010
+2026-04-27 12:55:48 [INFO] Завершение майнера 'lolminer' (PID=36036)...
+2026-04-27 12:55:53 [WARNING] Процесс PID=36036 принудительно завершён.
+2026-04-27 12:55:53 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:55:53 [INFO] [Stop] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.34.44 | duration=180.0
+2026-04-27 12:55:53 [INFO] Cooldown 30 сек...
+2026-04-27 12:56:23 [INFO] ============================================================
+2026-04-27 12:56:23 [INFO] Сессия: Stratum_Dual_K1Pool_ETC_ZIL | Монета: ETC | Майнер: lolminer
+2026-04-27 12:56:23 [INFO] Проверка доступности eu.etc.k1pool.com:3821...
+2026-04-27 12:56:23 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool eu.etc.k1pool.com:3821 --user KrcwTAKUocWPopbeBHrC2QN3AmMHVNqUh53.test_dual_k1_3821
+2026-04-27 12:56:23 [INFO] Майнер 'lolminer' запущен, PID=36402
+2026-04-27 12:56:23 [INFO] [Start] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=
+2026-04-27 12:56:25 [INFO] TCP-соединение: 10.112.187.21:52542 -> 135.125.8.177:3821
+2026-04-27 12:59:23 [INFO] Завершение майнера 'lolminer' (PID=36402)...
+2026-04-27 12:59:28 [WARNING] Процесс PID=36402 принудительно завершён.
+2026-04-27 12:59:28 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 12:59:28 [INFO] [Stop] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=180.0
+2026-04-27 12:59:28 [INFO] Cooldown 30 сек...
+2026-04-27 12:59:58 [INFO] ============================================================
+2026-04-27 12:59:58 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 12:59:58 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 12:59:59 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 12:59:59 [INFO] Майнер 'lolminer' запущен, PID=36785
+2026-04-27 12:59:59 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 13:00:01 [INFO] TCP-соединение: 10.112.187.21:35188 -> 5.189.201.156:3106
+2026-04-27 13:02:59 [INFO] Завершение майнера 'lolminer' (PID=36785)...
+2026-04-27 13:03:01 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 13:03:01 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=5.189.201.156 | duration=180.0
+2026-04-27 13:03:01 [INFO] Cooldown 30 сек...
+2026-04-27 13:03:31 [INFO] ============================================================
+2026-04-27 13:03:31 [INFO] Сессия: Stratum_ALPH_Kryptex_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 13:03:31 [INFO] Проверка доступности alph.kryptex.network:7777...
+2026-04-27 13:03:32 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool alph.kryptex.network:7777 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777
+2026-04-27 13:03:32 [INFO] Майнер 'lolminer' запущен, PID=37153
+2026-04-27 13:03:32 [INFO] [Start] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=
+2026-04-27 13:03:34 [INFO] TCP-соединение: 10.112.187.21:57788 -> 138.201.33.147:7777
+2026-04-27 13:06:32 [INFO] Завершение майнера 'lolminer' (PID=37153)...
+2026-04-27 13:06:34 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 13:06:34 [INFO] [Stop] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=180.0
+2026-04-27 13:06:34 [INFO] Cooldown 30 сек...
+2026-04-27 14:29:15 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 3 мин | Cooldown: 0 мин | Пулов: 3
+2026-04-27 14:29:15 [INFO] ============================================================
+2026-04-27 14:29:15 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 14:29:15 [INFO] Проверка доступности stratum2+tcp://v2.stratum.braiins.com:3336...
+2026-04-27 14:29:15 [WARNING] Порт stratum2+tcp://v2.stratum.braiins.com:3336 недоступен — пропускаем сессию.
+2026-04-27 14:29:15 [INFO] [Skip] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=N/A | duration=
+2026-04-27 14:29:15 [INFO] ============================================================
+2026-04-27 14:29:15 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 14:29:15 [INFO] Проверка доступности stratum2+tcp://us-east.lincoin.com:3336...
+2026-04-27 14:29:15 [WARNING] Порт stratum2+tcp://us-east.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-04-27 14:29:15 [INFO] [Skip] BTC | stratum2+tcp://us-east.lincoin.com:3336 | pool=N/A | duration=
+2026-04-27 14:29:15 [INFO] ============================================================
+2026-04-27 14:29:15 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: xmrig
+2026-04-27 14:29:15 [INFO] Проверка доступности stratum2+tcp://sv2.ocean.xyz:3333...
+2026-04-27 14:29:15 [WARNING] Порт stratum2+tcp://sv2.ocean.xyz:3333 недоступен — пропускаем сессию.
+2026-04-27 14:29:15 [INFO] [Skip] BTC | stratum2+tcp://sv2.ocean.xyz:3333 | pool=N/A | duration=

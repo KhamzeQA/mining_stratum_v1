@@ -37,6 +37,7 @@ miners:
       RVN: KAWPOW
       ERGO: AUTOLYKOS2
       BEAM: BEAM-III
+      ALPH: ALEPH
 
   srbminer:
     executable: miners/SRBMiner-Multi-3-1-7/SRBMiner-MULTI.exe
@@ -59,116 +60,167 @@ miners:
 # Поле miner — ключ из раздела miners выше
 # -----------------------------------------------------------------------------
 pools:
-  - name: ETC_2miners
-    coin: ETC
-    url: "etc.2miners.com:1010"
-    wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH"
-    password: "x"
-    miner: trex
+  # - name: ETC_2miners
+  #   coin: ETC
+  #   url: "etc.2miners.com:1010"
+  #   wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH"
+  #   password: "x"
+  #   miner: trex
 
-  - name: RVN_unmineable
-    coin: RVN
-    url: "stratum+tcp://kp.unmineable.com:3333"
-    wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333"
-    password: "RVN"
-    miner: trex
+  # - name: RVN_unmineable
+  #   coin: RVN
+  #   url: "stratum+tcp://kp.unmineable.com:3333"
+  #   wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333"
+  #   password: "RVN"
+  #   miner: trex
 
-  - name: stratum_v1_4444_ETC_Hiveon_IOIMiner
-    coin: ETC
-    url: "stratum+tcp://etc.hiveon.com:4444"
-    wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444"
-    password: "x"
-    miner: lolminer
+  # - name: stratum_v1_4444_ETC_Hiveon_IOIMiner
+  #   coin: ETC
+  #   url: "stratum+tcp://etc.hiveon.com:4444"
+  #   wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444"
+  #   password: "x"
+  #   miner: lolminer
 
-  - name: stratum_v1 5555_Monero_supportxmr_XMRig
-    coin: XMR
-    url: "stratum+tcp://pool.supportxmr.com:5555"
-    wallet: "0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555"
-    password: "x"
-    miner: xmrig
+  # - name: stratum_v1 5555_Monero_supportxmr_XMRig
+  #   coin: XMR
+  #   url: "stratum+tcp://pool.supportxmr.com:5555"
+  #   wallet: "0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555"
+  #   password: "x"
+  #   miner: xmrig
 
-  - name: stratum_v1_8888_Ravencoin_hiveon_T_Rex
-    coin: RVN
-    url: "stratum+tcp://rvn.hiveon.com:8888"
-    wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888"
-    password: "x"
-    miner: trex
+  # - name: stratum_v1_8888_Ravencoin_hiveon_T_Rex
+  #   coin: RVN
+  #   url: "stratum+tcp://rvn.hiveon.com:8888"
+  #   wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888"
+  #   password: "x"
+  #   miner: trex
 
-  - name: Stratum_v1_80_BTC_unmineable_XMRIG
-    coin: BTC
-    url: "stratum+tcp://rx.unmineable.com:80"
-    wallet: "BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80"
-    password: "x"
-    miner: xmrig
+  # - name: Stratum_v1_80_BTC_unmineable_XMRIG
+  #   coin: BTC
+  #   url: "stratum+tcp://rx.unmineable.com:80"
+  #   wallet: "BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80"
+  #   password: "x"
+  #   miner: xmrig
 
-  - name: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner
-    coin: ETC
-    url: "stratum+tcp://etc.poolbinance.com:443"
-    wallet: "alan.stratum_v1_443"
-    password: "x"
-    miner: lolminer
+  # - name: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner
+  #   coin: ETC
+  #   url: "stratum+tcp://etc.poolbinance.com:443"
+  #   wallet: "alan.stratum_v1_443"
+  #   password: "x"
+  #   miner: lolminer
 
-  - name: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner
-    coin: ETC
-    url: "stratum+tcp://etc.poolbinance.com:25"
-    wallet: "alan.stratum_v1_25"
-    password: "x"
-    miner: lolminer    
+  # - name: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner
+  #   coin: ETC
+  #   url: "stratum+tcp://etc.poolbinance.com:25"
+  #   wallet: "alan.stratum_v1_25"
+  #   password: "x"
+  #   miner: lolminer    
 
-  - name: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig
-    coin: XMR
-    url: "stratum+ssl://pool.supportxmr.com:443"
-    wallet: "49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI"
-    password: "x"
-    miner: xmrig
+  # - name: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig
+  #   coin: XMR
+  #   url: "stratum+ssl://pool.supportxmr.com:443"
+  #   wallet: "49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI"
+  #   password: "x"
+  #   miner: xmrig
 
-  - name: stratum v1 443_with SNI_unmineable_SRBMiner
-    coin: RVN
-    url: "stratum+tls://kp.unmineable.com:443"
-    wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_443"
-    password: "x"
-    miner: srbminer
+  # - name: stratum v1 443_with SNI_unmineable_SRBMiner
+  #   coin: RVN
+  #   url: "stratum+tls://kp.unmineable.com:443"
+  #   wallet: "RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_443"
+  #   password: "x"
+  #   miner: srbminer
 
-  - name: BTC-SV1-Nicehash_9200_XMpig
-    coin: BTC
-    url: "stratum+tcp://randomxmonero.auto.nicehash.com:9200"
-    wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200"
-    password: "x"
-    miner: xmrig
+  # - name: BTC-SV1-Nicehash_9200_XMpig
+  #   coin: BTC
+  #   url: "stratum+tcp://randomxmonero.auto.nicehash.com:9200"
+  #   wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200"
+  #   password: "x"
+  #   miner: xmrig
 
-  - name: BTC-SV1-Nicehash_443_XMpig
-    coin: BTC
-    url: "stratum+tcp://randomxmonero.auto.nicehash.com:443"
-    wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443"
-    password: "x"
-    miner: xmrig
-# -----------------------------------------------------------------------------
-# Примеры дополнительных пулов (закомментированы)
-# -----------------------------------------------------------------------------
-#  - name: ETC_gminer
-#    coin: ETC
-#    url: "etc.2miners.com:1010"
-#    wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH"
-#    password: "x"
-#    miner: gminer
-#
-#  - name: ETC_lolminer
-#    coin: ETC
-#    url: "etc.2miners.com:1010"
-#    wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH"
-#    password: "x"
-#    miner: lolminer
-#
-#  - name: ETC_srbminer
-#    coin: ETC
-#    url: "etc.2miners.com:1010"
-#    wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH"
-#    password: "x"
-#    miner: srbminer
-#
-#  - name: XMR_xmrig
-#    coin: XMR
-#    url: "pool.supportxmr.com:3333"
-#    wallet: "YOUR_XMR_WALLET"
-#    password: "x"
-#    miner: xmrig
+  # - name: BTC-SV1-Nicehash_443_XMpig
+  #   coin: BTC
+  #   url: "stratum+tcp://randomxmonero.auto.nicehash.com:443"
+  #   wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443"
+  #   password: "x"
+  #   miner: xmrig
+
+# =================================================================
+  # 1. КЛАССИЧЕСКИЙ TCP-ТРАФИК (БАЗОВЫЕ СИГНАТУРЫ)
+  # =================================================================
+
+
+  # # Эталонный RandomX (CPU). Крупнейший пул SupportXMR.
+  # - name: Stratum_XMR_SupportXMR_TCP
+  #   coin: XMR
+  #   url: "stratum+tcp://pool.supportxmr.com:3333"
+  #   wallet: "49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr"
+  #   password: "x"
+  #   miner: xmrig
+
+  # # Эталонный KawPow (GPU). Требует интенсивного обмена данными.
+  # - name: Stratum_RVN_2Miners_TCP
+  #   coin: RVN
+  #   url: "stratum+tcp://rvn.2miners.com:6060"
+  #   wallet: "RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn"
+  #   password: "x"
+  #   miner: trex
+
+  # # =================================================================
+  # # 2. МАСКИРОВКА ПОД HTTP (ПОРТ 80) - БЕЗ ШИФРОВАНИЯ
+  # # =================================================================
+  
+  # # NiceHash RandomX на порту 80. Майнит XMR, но использует BTC кошелек.
+  # # ВАЖНО: coin указан XMR, чтобы диспетчер понял, что это алгоритм RandomX.
+  # - name: Stratum_BTC_Nicehash_Port80
+  #   coin: XMR 
+  #   url: "stratum+tcp://randomxmonero.auto.nicehash.com:80"
+  #   wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh"
+  #   password: "x"
+  #   miner: xmrig
+
+  # # 2Miners Ravencoin на порту 80.
+  # - name: Stratum_RVN_2Miners_Port80
+  #   coin: RVN
+  #   url: "stratum+tcp://rvn.2miners.com:80"
+  #   wallet: "RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_80"
+  #   password: "x"
+  #   miner: trex
+
+  # # =================================================================
+  # # 3. ШИФРОВАННЫЙ ТРАФИК (SSL/TLS) - ПРОВЕРКА DPI
+  # # =================================================================
+  
+  # # Строгий SSL от 2Miners. Порт 11010 выделен специально для TLS.
+  # - name: Stratum_ETC_2Miners_SSL
+  #   coin: ETC
+  #   url: "stratum+ssl://etc.2miners.com:11010"
+  #   wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl"
+  #   password: "x"
+  #   miner: lolminer
+
+  # # =================================================================
+  # # 4. СПЕЦИФИЧНЫЕ ПАТТЕРНЫ (ВЫСОКАЯ ЧАСТОТА И ДУАЛ-МАЙНИНГ)
+  # # =================================================================
+  
+  # # Дуал-майнинг на Ezil (ETC + ZIL). Дает редкие, но резкие всплески трафика ZIL.
+  # - name: Stratum_Dual_Ezil_ETC_ZIL
+  #   coin: ETC
+  #   url: "stratum+tcp://eu.ezil.me:4444"
+  #   wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.zil15u2y3cns8eam600c2md079shmqr2r4txy8t225.test_dual"
+  #   password: "x"
+  #   miner: lolminer
+
+  # # Alephium на HeroMiners. Блоки находятся каждую секунду = огромный спам пакетами.
+  # - name: Stratum_ALPH_HeroMiners_Spam
+  #   coin: ALPH
+  #   url: "stratum+tcp://alephium.herominers.com:1190"
+  #   wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph" # Валидный ALPH кошелек для теста
+  #   password: "x"
+  #   miner: lolminer
+
+  # - name: Stratum_ALPH_Kryptex_Spam
+  #   coin: ALPH
+  #   url: "stratum+tcp://alph.kryptex.network:7777"
+  #   wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777"
+  #   password: "x"
+  #   miner: lolminer

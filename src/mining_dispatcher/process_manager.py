@@ -44,7 +44,12 @@ class MinerProcess:
 
     def _build_args_lolminer(self, algo: str, url: str, wallet: str, password: str) -> List[str]:
         exe = self._resolve_exe()
-        return [exe, "--algo", algo, "--pool", url, "--user", wallet]
+        
+        # Извлекаем чистый хост и порт, отбрасывая stratum+tcp://
+        host, port = parse_pool_url(url)
+        clean_url = f"{host}:{port}"
+        
+        return [exe, "--algo", algo, "--pool", clean_url, "--user", wallet]
 
     def _build_args_srbminer(self, algo: str, url: str, wallet: str, password: str) -> List[str]:
         exe = self._resolve_exe()
