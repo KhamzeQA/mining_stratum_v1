@@ -2093,3 +2093,417 @@ Translator proxy config error: Bad `config` TOML deserialize: `missing field `jo
 2026-04-27 17:35:56 [INFO] Прокси 'stratum2-proxy' остановлен.
 2026-04-27 17:35:56 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=120.0
 2026-04-27 17:35:56 [INFO] Cooldown 30 сек...
+2026-04-27 17:58:41 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 20
+2026-04-27 17:58:41 [INFO] ============================================================
+2026-04-27 17:58:41 [INFO] Сессия: ETC_2miners | Монета: ETC | Майнер: trex
+2026-04-27 17:58:41 [INFO] Проверка доступности etc.2miners.com:1010...
+2026-04-27 17:58:41 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a etchash -o stratum+tcp://etc.2miners.com:1010 -u 0x872587e903c2c57c9509d07ad91e34c2506128aa.ZH -p x
+2026-04-27 17:58:43 [INFO] Майнер 'trex' запущен, PID=91374
+2026-04-27 17:58:43 [INFO] [Start] ETC | etc.2miners.com:1010 | pool=141.95.34.186 | duration=
+2026-04-27 17:58:43 [INFO] TCP-соединение: 10.112.187.21:33882 -> 141.95.124.99:1010
+2026-04-27 18:00:41 [INFO] Завершение процесса 'trex' (PID=91374)...
+2026-04-27 18:00:43 [INFO] Майнер 'trex' остановлен.
+2026-04-27 18:00:43 [INFO] [Stop] ETC | etc.2miners.com:1010 | pool=141.95.124.99 | duration=120.0
+2026-04-27 18:00:43 [INFO] Cooldown 18 сек...
+2026-04-27 18:01:01 [INFO] ============================================================
+2026-04-27 18:01:01 [INFO] Сессия: RVN_unmineable | Монета: RVN | Майнер: trex
+2026-04-27 18:01:02 [INFO] Проверка доступности kp.unmineable.com:3333...
+2026-04-27 18:01:02 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://kp.unmineable.com:3333 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_3333 -p RVN
+2026-04-27 18:01:04 [INFO] Майнер 'trex' запущен, PID=91689
+2026-04-27 18:01:04 [INFO] [Start] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=
+2026-04-27 18:01:04 [INFO] TCP-соединение: 10.112.187.21:52546 -> 159.223.72.70:3333
+2026-04-27 18:03:02 [INFO] Завершение процесса 'trex' (PID=91689)...
+2026-04-27 18:03:03 [INFO] Майнер 'trex' остановлен.
+2026-04-27 18:03:03 [INFO] [Stop] RVN | stratum+tcp://kp.unmineable.com:3333 | pool=159.223.72.70 | duration=120.0
+2026-04-27 18:03:03 [INFO] Cooldown 18 сек...
+2026-04-27 18:03:21 [INFO] ============================================================
+2026-04-27 18:03:21 [INFO] Сессия: stratum_v1_4444_ETC_Hiveon_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 18:03:21 [INFO] Проверка доступности etc.hiveon.com:4444...
+2026-04-27 18:03:21 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.hiveon.com:4444 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.stratum_v1_4444
+2026-04-27 18:03:23 [INFO] Майнер 'lolminer' запущен, PID=92202
+2026-04-27 18:03:23 [INFO] [Start] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=
+2026-04-27 18:03:23 [INFO] TCP-соединение: 10.112.187.21:48792 -> 65.109.39.107:4444
+2026-04-27 18:05:21 [INFO] Завершение процесса 'lolminer' (PID=92202)...
+2026-04-27 18:05:26 [WARNING] Процесс PID=92202 принудительно завершён.
+2026-04-27 18:05:27 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:05:27 [INFO] [Stop] ETC | stratum+tcp://etc.hiveon.com:4444 | pool=65.109.39.107 | duration=120.0
+2026-04-27 18:05:27 [INFO] Cooldown 18 сек...
+2026-04-27 18:05:45 [INFO] ============================================================
+2026-04-27 18:05:45 [INFO] Сессия: stratum_v1 5555_Monero_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-04-27 18:05:45 [INFO] Проверка доступности pool.supportxmr.com:5555...
+2026-04-27 18:05:45 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://pool.supportxmr.com:5555 -u 0x70e10bab1c9b91449d192d987012115fe738c492.stratum_v1_5555 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:05:47 [INFO] Майнер 'xmrig' запущен, PID=92459
+2026-04-27 18:05:47 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=
+2026-04-27 18:05:47 [INFO] TCP-соединение: 10.112.187.21:46106 -> 107.178.98.234:5555
+2026-04-27 18:07:45 [INFO] Завершение процесса 'xmrig' (PID=92459)...
+2026-04-27 18:07:45 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:07:45 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:5555 | pool=107.178.98.234 | duration=120.0
+2026-04-27 18:07:45 [INFO] Cooldown 18 сек...
+2026-04-27 18:08:03 [INFO] ============================================================
+2026-04-27 18:08:03 [INFO] Сессия: stratum_v1_8888_Ravencoin_hiveon_T_Rex | Монета: RVN | Майнер: trex
+2026-04-27 18:08:03 [INFO] Проверка доступности rvn.hiveon.com:8888...
+2026-04-27 18:08:04 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.hiveon.com:8888 -u RVN:RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.stratum_v1_8888 -p x
+2026-04-27 18:08:06 [INFO] Майнер 'trex' запущен, PID=92709
+2026-04-27 18:08:06 [INFO] [Start] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=
+2026-04-27 18:08:06 [INFO] TCP-соединение: 10.112.187.21:59588 -> 65.108.142.55:8888
+2026-04-27 18:10:04 [INFO] Завершение процесса 'trex' (PID=92709)...
+2026-04-27 18:10:05 [INFO] Майнер 'trex' остановлен.
+2026-04-27 18:10:05 [INFO] [Stop] RVN | stratum+tcp://rvn.hiveon.com:8888 | pool=65.108.142.55 | duration=120.0
+2026-04-27 18:10:05 [INFO] Cooldown 18 сек...
+2026-04-27 18:10:23 [INFO] ============================================================
+2026-04-27 18:10:23 [INFO] Сессия: Stratum_v1_80_BTC_unmineable_XMRIG | Монета: BTC | Майнер: xmrig
+2026-04-27 18:10:23 [INFO] Проверка доступности rx.unmineable.com:80...
+2026-04-27 18:10:23 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://rx.unmineable.com:80 -u BTC:1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.stratum_v1_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:10:25 [INFO] Майнер 'xmrig' запущен, PID=93039
+2026-04-27 18:10:25 [INFO] [Start] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=
+2026-04-27 18:10:25 [INFO] TCP-соединение: 10.112.187.21:33542 -> 146.190.87.102:80
+2026-04-27 18:12:23 [INFO] Завершение процесса 'xmrig' (PID=93039)...
+2026-04-27 18:12:23 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:12:23 [INFO] [Stop] BTC | stratum+tcp://rx.unmineable.com:80 | pool=146.190.87.102 | duration=120.0
+2026-04-27 18:12:23 [INFO] Cooldown 18 сек...
+2026-04-27 18:12:41 [INFO] ============================================================
+2026-04-27 18:12:41 [INFO] Сессия: Stratum_v1_443_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 18:12:42 [INFO] Проверка доступности etc.poolbinance.com:443...
+2026-04-27 18:12:42 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.poolbinance.com:443 --user alan.stratum_v1_443
+2026-04-27 18:12:44 [INFO] Майнер 'lolminer' запущен, PID=93319
+2026-04-27 18:12:44 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=99.83.144.230 | duration=
+2026-04-27 18:12:44 [INFO] TCP-соединение: 10.112.187.21:37288 -> 75.2.79.211:443
+2026-04-27 18:14:42 [INFO] Завершение процесса 'lolminer' (PID=93319)...
+2026-04-27 18:14:47 [WARNING] Процесс PID=93319 принудительно завершён.
+2026-04-27 18:14:47 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:14:47 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:443 | pool=75.2.79.211 | duration=120.0
+2026-04-27 18:14:47 [INFO] Cooldown 18 сек...
+2026-04-27 18:15:05 [INFO] ============================================================
+2026-04-27 18:15:05 [INFO] Сессия: Stratum_v1_25_TCP_ETC_poolbinance_IOIMiner | Монета: ETC | Майнер: lolminer
+2026-04-27 18:15:05 [INFO] Проверка доступности etc.poolbinance.com:25...
+2026-04-27 18:15:05 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.poolbinance.com:25 --user alan.stratum_v1_25
+2026-04-27 18:15:07 [INFO] Майнер 'lolminer' запущен, PID=93505
+2026-04-27 18:15:07 [INFO] [Start] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=
+2026-04-27 18:15:07 [INFO] TCP-соединение: 10.112.187.21:40770 -> 75.2.79.211:25
+2026-04-27 18:17:05 [INFO] Завершение процесса 'lolminer' (PID=93505)...
+2026-04-27 18:17:10 [WARNING] Процесс PID=93505 принудительно завершён.
+2026-04-27 18:17:10 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:17:10 [INFO] [Stop] ETC | stratum+tcp://etc.poolbinance.com:25 | pool=75.2.79.211 | duration=120.0
+2026-04-27 18:17:10 [INFO] Cooldown 18 сек...
+2026-04-27 18:17:28 [INFO] ============================================================
+2026-04-27 18:17:28 [INFO] Сессия: Stratum_v1_Monero_443_TLS_not_SNI_supportxmr_XMRig | Монета: XMR | Майнер: xmrig
+2026-04-27 18:17:28 [INFO] Проверка доступности pool.supportxmr.com:443...
+2026-04-27 18:17:28 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+ssl://pool.supportxmr.com:443 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.stratum_v1_443_TLS_not_SNI -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:17:30 [INFO] Майнер 'xmrig' запущен, PID=93787
+2026-04-27 18:17:30 [INFO] [Start] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=
+2026-04-27 18:17:30 [INFO] TCP-соединение: 10.112.187.21:56942 -> 107.178.98.234:443
+2026-04-27 18:19:28 [INFO] Завершение процесса 'xmrig' (PID=93787)...
+2026-04-27 18:19:28 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:19:28 [INFO] [Stop] XMR | stratum+ssl://pool.supportxmr.com:443 | pool=107.178.98.234 | duration=120.0
+2026-04-27 18:19:28 [INFO] Cooldown 18 сек...
+2026-04-27 18:19:47 [INFO] ============================================================
+2026-04-27 18:19:47 [INFO] Сессия: stratum v1 443_with SNI_unmineable_SRBMiner | Монета: RVN | Майнер: srbminer
+2026-04-27 18:19:47 [INFO] Проверка доступности stratum+tls://kp.unmineable.com:443...
+2026-04-27 18:19:47 [WARNING] Порт stratum+tls://kp.unmineable.com:443 недоступен — пропускаем сессию.
+2026-04-27 18:19:47 [INFO] [Skip] RVN | stratum+tls://kp.unmineable.com:443 | pool=N/A | duration=
+2026-04-27 18:19:47 [INFO] ============================================================
+2026-04-27 18:19:47 [INFO] Сессия: BTC-SV1-Nicehash_9200_XMpig | Монета: BTC | Майнер: xmrig
+2026-04-27 18:19:47 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:9200...
+2026-04-27 18:19:47 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://randomxmonero.auto.nicehash.com:9200 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_9200 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:19:49 [INFO] Майнер 'xmrig' запущен, PID=94094
+2026-04-27 18:19:49 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=
+2026-04-27 18:20:09 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 18:21:47 [INFO] Завершение процесса 'xmrig' (PID=94094)...
+2026-04-27 18:21:47 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:21:47 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:9200 | pool=34.149.22.228 | duration=120.0
+2026-04-27 18:21:47 [INFO] Cooldown 18 сек...
+2026-04-27 18:22:05 [INFO] ============================================================
+2026-04-27 18:22:05 [INFO] Сессия: BTC-SV1-Nicehash_443_XMpig | Монета: BTC | Майнер: xmrig
+2026-04-27 18:22:05 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:443...
+2026-04-27 18:22:05 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://randomxmonero.auto.nicehash.com:443 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.nicehash_443 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:22:07 [INFO] Майнер 'xmrig' запущен, PID=94323
+2026-04-27 18:22:07 [INFO] [Start] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=
+2026-04-27 18:22:27 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 18:24:05 [INFO] Завершение процесса 'xmrig' (PID=94323)...
+2026-04-27 18:24:05 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:24:05 [INFO] [Stop] BTC | stratum+tcp://randomxmonero.auto.nicehash.com:443 | pool=34.149.22.228 | duration=120.0
+2026-04-27 18:24:05 [INFO] Cooldown 18 сек...
+2026-04-27 18:24:23 [INFO] ============================================================
+2026-04-27 18:24:23 [INFO] Сессия: Stratum_XMR_SupportXMR_TCP | Монета: XMR | Майнер: xmrig
+2026-04-27 18:24:23 [INFO] Проверка доступности pool.supportxmr.com:3333...
+2026-04-27 18:24:23 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://pool.supportxmr.com:3333 -u 49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr_3333 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:24:25 [INFO] Майнер 'xmrig' запущен, PID=94556
+2026-04-27 18:24:25 [INFO] [Start] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=
+2026-04-27 18:24:26 [INFO] TCP-соединение: 10.112.187.21:54376 -> 107.178.98.234:3333
+2026-04-27 18:26:23 [INFO] Завершение процесса 'xmrig' (PID=94556)...
+2026-04-27 18:26:24 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:26:24 [INFO] [Stop] XMR | stratum+tcp://pool.supportxmr.com:3333 | pool=107.178.98.234 | duration=120.0
+2026-04-27 18:26:24 [INFO] Cooldown 18 сек...
+2026-04-27 18:26:42 [INFO] ============================================================
+2026-04-27 18:26:42 [INFO] Сессия: Stratum_RVN_2Miners_TCP | Монета: RVN | Майнер: trex
+2026-04-27 18:26:42 [INFO] Проверка доступности rvn.2miners.com:6060...
+2026-04-27 18:26:42 [INFO] Запуск майнера 'trex': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/trex/t-rex -a kawpow -o stratum+tcp://rvn.2miners.com:6060 -u RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn_6060 -p x
+2026-04-27 18:26:44 [INFO] Майнер 'trex' запущен, PID=94837
+2026-04-27 18:26:44 [INFO] [Start] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=51.89.99.172 | duration=
+2026-04-27 18:26:44 [INFO] TCP-соединение: 10.112.187.21:56538 -> 51.89.99.172:6060
+2026-04-27 18:28:42 [INFO] Завершение процесса 'trex' (PID=94837)...
+2026-04-27 18:28:43 [INFO] Майнер 'trex' остановлен.
+2026-04-27 18:28:43 [INFO] [Stop] RVN | stratum+tcp://rvn.2miners.com:6060 | pool=51.89.99.172 | duration=120.0
+2026-04-27 18:28:43 [INFO] Cooldown 18 сек...
+2026-04-27 18:29:01 [INFO] ============================================================
+2026-04-27 18:29:01 [INFO] Сессия: Stratum_BTC_Nicehash_Port80 | Монета: XMR | Майнер: xmrig
+2026-04-27 18:29:01 [INFO] Проверка доступности randomxmonero.auto.nicehash.com:80...
+2026-04-27 18:29:01 [INFO] Запуск майнера 'xmrig': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/xmrig/xmrig -o stratum+tcp://randomxmonero.auto.nicehash.com:80 -u 33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh_80 -p x -a rx/0 --donate-level 1 --no-color
+2026-04-27 18:29:03 [INFO] Майнер 'xmrig' запущен, PID=95124
+2026-04-27 18:29:03 [INFO] [Start] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=
+2026-04-27 18:29:23 [WARNING] TCP-соединение майнера не найдено (порт не определён).
+2026-04-27 18:31:01 [INFO] Завершение процесса 'xmrig' (PID=95124)...
+2026-04-27 18:31:01 [INFO] Майнер 'xmrig' остановлен.
+2026-04-27 18:31:01 [INFO] [Stop] XMR | stratum+tcp://randomxmonero.auto.nicehash.com:80 | pool=34.149.22.228 | duration=120.0
+2026-04-27 18:31:01 [INFO] Cooldown 18 сек...
+2026-04-27 18:31:19 [INFO] ============================================================
+2026-04-27 18:31:19 [INFO] Сессия: Stratum_ETC_2Miners_SSL | Монета: ETC | Майнер: lolminer
+2026-04-27 18:31:19 [INFO] Проверка доступности etc.2miners.com:11010...
+2026-04-27 18:31:19 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool etc.2miners.com:11010 --user 0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl
+2026-04-27 18:31:21 [INFO] Майнер 'lolminer' запущен, PID=95315
+2026-04-27 18:31:21 [INFO] [Start] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.124.99 | duration=
+2026-04-27 18:31:21 [INFO] TCP-соединение: 10.112.187.21:53686 -> 141.95.124.99:11010
+2026-04-27 18:33:19 [INFO] Завершение процесса 'lolminer' (PID=95315)...
+2026-04-27 18:33:24 [WARNING] Процесс PID=95315 принудительно завершён.
+2026-04-27 18:33:24 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:33:24 [INFO] [Stop] ETC | stratum+ssl://etc.2miners.com:11010 | pool=141.95.124.99 | duration=120.0
+2026-04-27 18:33:24 [INFO] Cooldown 18 сек...
+2026-04-27 18:33:42 [INFO] ============================================================
+2026-04-27 18:33:42 [INFO] Сессия: Stratum_Dual_K1Pool_ETC_ZIL | Монета: ETC | Майнер: lolminer
+2026-04-27 18:33:43 [INFO] Проверка доступности eu.etc.k1pool.com:3821...
+2026-04-27 18:33:43 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ETCHASH --pool eu.etc.k1pool.com:3821 --user KrcwTAKUocWPopbeBHrC2QN3AmMHVNqUh53.test_dual_k1_3821
+2026-04-27 18:33:45 [INFO] Майнер 'lolminer' запущен, PID=95562
+2026-04-27 18:33:45 [INFO] [Start] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=
+2026-04-27 18:33:45 [INFO] TCP-соединение: 10.112.187.21:58616 -> 135.125.8.177:3821
+2026-04-27 18:35:43 [INFO] Завершение процесса 'lolminer' (PID=95562)...
+2026-04-27 18:35:48 [WARNING] Процесс PID=95562 принудительно завершён.
+2026-04-27 18:35:48 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:35:48 [INFO] [Stop] ETC | stratum+tcp://eu.etc.k1pool.com:3821 | pool=135.125.8.177 | duration=120.0
+2026-04-27 18:35:48 [INFO] Cooldown 18 сек...
+2026-04-27 18:36:06 [INFO] ============================================================
+2026-04-27 18:36:06 [INFO] Сессия: Stratum_ALPH_WoolyPooly_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 18:36:06 [INFO] Проверка доступности pool.eu.woolypooly.com:3106...
+2026-04-27 18:36:06 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool pool.eu.woolypooly.com:3106 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106
+2026-04-27 18:36:08 [INFO] Майнер 'lolminer' запущен, PID=95807
+2026-04-27 18:36:08 [INFO] [Start] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=91.98.46.142 | duration=
+2026-04-27 18:36:08 [INFO] TCP-соединение: 10.112.187.21:33330 -> 5.189.201.156:3106
+2026-04-27 18:38:06 [INFO] Завершение процесса 'lolminer' (PID=95807)...
+2026-04-27 18:38:09 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:38:09 [INFO] [Stop] ALPH | stratum+tcp://pool.eu.woolypooly.com:3106 | pool=5.189.201.156 | duration=120.0
+2026-04-27 18:38:09 [INFO] Cooldown 18 сек...
+2026-04-27 18:38:27 [INFO] ============================================================
+2026-04-27 18:38:27 [INFO] Сессия: Stratum_ALPH_Kryptex_Spam | Монета: ALPH | Майнер: lolminer
+2026-04-27 18:38:27 [INFO] Проверка доступности alph.kryptex.network:7777...
+2026-04-27 18:38:28 [INFO] Запуск майнера 'lolminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/lolminer/lolMiner --algo ALEPH --pool alph.kryptex.network:7777 --user 17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777
+2026-04-27 18:38:30 [INFO] Майнер 'lolminer' запущен, PID=96070
+2026-04-27 18:38:30 [INFO] [Start] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=
+2026-04-27 18:38:30 [INFO] TCP-соединение: 10.112.187.21:54634 -> 138.201.33.147:7777
+2026-04-27 18:40:28 [INFO] Завершение процесса 'lolminer' (PID=96070)...
+2026-04-27 18:40:31 [INFO] Майнер 'lolminer' остановлен.
+2026-04-27 18:40:31 [INFO] [Stop] ALPH | stratum+tcp://alph.kryptex.network:7777 | pool=138.201.33.147 | duration=120.0
+2026-04-27 18:40:31 [INFO] Cooldown 18 сек...
+2026-04-27 18:40:49 [INFO] ============================================================
+2026-04-27 18:40:49 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: cpuminer
+2026-04-27 18:40:49 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-04-27 18:40:49 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-04-27 18:40:51 [INFO] Прокси 'stratum2-proxy' запущен, PID=96303
+2026-04-27 18:40:51 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-04-27 18:40:51 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-04-27 18:40:53 [INFO] Майнер 'cpuminer' запущен, PID=96353
+2026-04-27 18:40:53 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=
+2026-04-27 18:40:53 [INFO] TCP-соединение: 10.112.187.21:37668 -> 172.65.65.63:3336
+2026-04-27 18:42:49 [INFO] Завершение процесса 'cpuminer' (PID=96353)...
+2026-04-27 18:42:49 [INFO] Майнер 'cpuminer' остановлен.
+2026-04-27 18:42:49 [INFO] Завершение процесса 'stratum2-proxy' (PID=96303)...
+2026-04-27 18:42:49 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-04-27 18:42:49 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=120.0
+2026-04-27 18:42:49 [INFO] Cooldown 18 сек...
+2026-05-12 14:05:32 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 10 мин | Cooldown: 0 мин | Пулов: 1
+2026-05-12 14:05:32 [INFO] ============================================================
+2026-05-12 14:05:32 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: cpuminer
+2026-05-12 14:05:48 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-05-12 14:05:48 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 14:05:50 [INFO] Прокси 'stratum2-proxy' запущен, PID=37489
+2026-05-12 14:05:55 [CRITICAL] Прокси 'stratum2-proxy' не поднял локальный порт 127.0.0.1:3333 за 5 сек.
+2026-05-12 14:05:55 [INFO] Завершение процесса 'stratum2-proxy' (PID=37489)...
+2026-05-12 14:05:55 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=N/A | duration=0
+2026-05-12 14:08:38 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 10 мин | Cooldown: 0 мин | Пулов: 1
+2026-05-12 14:08:38 [INFO] ============================================================
+2026-05-12 14:08:38 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: cpuminer
+2026-05-12 14:08:38 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-05-12 14:08:38 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 14:08:40 [INFO] Прокси 'stratum2-proxy' запущен, PID=39968
+2026-05-12 14:08:40 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 14:08:40 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 14:08:42 [INFO] Майнер 'cpuminer' запущен, PID=40020
+2026-05-12 14:08:42 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=
+2026-05-12 14:08:42 [INFO] TCP-соединение: 10.33.51.21:47042 -> 172.65.65.63:3336
+2026-05-12 14:18:38 [INFO] Завершение процесса 'cpuminer' (PID=40020)...
+2026-05-12 14:18:38 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 14:18:38 [INFO] Завершение процесса 'stratum2-proxy' (PID=39968)...
+2026-05-12 14:18:38 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 14:18:38 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=600.0
+2026-05-12 14:18:38 [INFO] Cooldown 18 сек...
+2026-05-12 16:20:16 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 6
+2026-05-12 16:20:16 [INFO] ============================================================
+2026-05-12 16:20:16 [INFO] Сессия: Stratum_V2_Braiins_BTC | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:20:16 [INFO] Проверка доступности v2.stratum.braiins.com:3336...
+2026-05-12 16:20:16 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:20:18 [INFO] Прокси 'stratum2-proxy' запущен, PID=56234
+2026-05-12 16:20:18 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 16:20:18 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 16:20:20 [INFO] Майнер 'cpuminer' запущен, PID=56310
+2026-05-12 16:20:20 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=
+2026-05-12 16:20:20 [INFO] TCP-соединение: 10.33.51.21:34370 -> 172.65.65.63:3336
+2026-05-12 16:22:16 [INFO] Завершение процесса 'cpuminer' (PID=56310)...
+2026-05-12 16:22:16 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 16:22:16 [INFO] Завершение процесса 'stratum2-proxy' (PID=56234)...
+2026-05-12 16:22:16 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 16:22:16 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3336 | pool=172.65.65.63 | duration=120.0
+2026-05-12 16:22:16 [INFO] Cooldown 18 сек...
+2026-05-12 16:22:34 [INFO] ============================================================
+2026-05-12 16:22:34 [INFO] Сессия: Stratum_V2_Lincoin_BTC | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:22:35 [INFO] Проверка доступности v2.eu.lincoin.com:3336...
+2026-05-12 16:22:35 [WARNING] Порт v2.eu.lincoin.com:3336 недоступен — пропускаем сессию.
+2026-05-12 16:22:35 [INFO] [Skip] BTC | stratum2+tcp://v2.eu.lincoin.com:3336 | pool=N/A | duration=
+2026-05-12 16:22:35 [INFO] ============================================================
+2026-05-12 16:22:35 [INFO] Сессия: Stratum_V2_Ocean_BTC | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:22:35 [INFO] Проверка доступности mine.ocean.xyz:3336...
+2026-05-12 16:22:40 [WARNING] Порт mine.ocean.xyz:3336 недоступен — пропускаем сессию.
+2026-05-12 16:22:40 [INFO] [Skip] BTC | stratum2+tcp://mine.ocean.xyz:3336 | pool=35.196.61.137 | duration=
+2026-05-12 16:22:40 [INFO] ============================================================
+2026-05-12 16:22:40 [INFO] Сессия: Stratum_V2_Braiins_BTC_443 | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:22:40 [INFO] Проверка доступности v2.stratum.braiins.com:443...
+2026-05-12 16:22:40 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:22:42 [INFO] Прокси 'stratum2-proxy' запущен, PID=56693
+2026-05-12 16:22:42 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 16:22:42 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 16:22:44 [INFO] Майнер 'cpuminer' запущен, PID=56745
+2026-05-12 16:22:44 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:443 | pool=172.65.65.63 | duration=
+2026-05-12 16:22:44 [INFO] TCP-соединение: 10.33.51.21:46298 -> 172.65.65.63:443
+2026-05-12 16:24:40 [INFO] Завершение процесса 'cpuminer' (PID=56745)...
+2026-05-12 16:24:40 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 16:24:40 [INFO] Завершение процесса 'stratum2-proxy' (PID=56693)...
+2026-05-12 16:24:40 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 16:24:40 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:443 | pool=172.65.65.63 | duration=120.0
+2026-05-12 16:24:40 [INFO] Cooldown 18 сек...
+2026-05-12 16:24:58 [INFO] ============================================================
+2026-05-12 16:24:58 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:24:58 [INFO] Проверка доступности v2.stratum.braiins.com:3338...
+2026-05-12 16:24:58 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:25:00 [INFO] Прокси 'stratum2-proxy' запущен, PID=57135
+2026-05-12 16:25:05 [CRITICAL] Прокси 'stratum2-proxy' не поднял локальный порт 127.0.0.1:3333 за 5 сек.
+2026-05-12 16:25:05 [INFO] Завершение процесса 'stratum2-proxy' (PID=57135)...
+2026-05-12 16:25:05 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:3338 | pool=172.65.65.63 | duration=0
+2026-05-12 16:25:05 [INFO] ============================================================
+2026-05-12 16:25:05 [INFO] Сессия: Stratum_V2_Ocean_BTC_443 | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:25:06 [INFO] Проверка доступности mine.ocean.xyz:443...
+2026-05-12 16:25:06 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:25:08 [INFO] Прокси 'stratum2-proxy' запущен, PID=57211
+2026-05-12 16:25:13 [CRITICAL] Прокси 'stratum2-proxy' не поднял локальный порт 127.0.0.1:3333 за 5 сек.
+2026-05-12 16:25:13 [INFO] Завершение процесса 'stratum2-proxy' (PID=57211)...
+2026-05-12 16:25:13 [INFO] [Error] BTC | stratum2+tcp://mine.ocean.xyz:443 | pool=44.205.75.83 | duration=0
+2026-05-12 16:28:44 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 2
+2026-05-12 16:28:44 [INFO] ============================================================
+2026-05-12 16:28:44 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:28:44 [INFO] Проверка доступности v2.stratum.braiins.com:3338...
+2026-05-12 16:28:44 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:28:46 [INFO] Прокси 'stratum2-proxy' запущен, PID=57729
+2026-05-12 16:28:46 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 16:28:46 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 16:28:48 [INFO] Майнер 'cpuminer' запущен, PID=57773
+2026-05-12 16:28:48 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3338 | pool=172.65.65.63 | duration=
+2026-05-12 16:28:48 [INFO] TCP-соединение: 10.33.51.21:53258 -> 172.65.65.63:3338
+2026-05-12 16:30:44 [INFO] Завершение процесса 'cpuminer' (PID=57773)...
+2026-05-12 16:30:44 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 16:30:44 [INFO] Завершение процесса 'stratum2-proxy' (PID=57729)...
+2026-05-12 16:30:44 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 16:30:44 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3338 | pool=172.65.65.63 | duration=120.0
+2026-05-12 16:30:44 [INFO] Cooldown 18 сек...
+2026-05-12 16:31:02 [INFO] ============================================================
+2026-05-12 16:31:02 [INFO] Сессия: Stratum_V2_Ocean_BTC_443 | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:31:02 [INFO] Проверка доступности mine.ocean.xyz:443...
+2026-05-12 16:31:07 [WARNING] Порт mine.ocean.xyz:443 недоступен — пропускаем сессию.
+2026-05-12 16:31:07 [INFO] [Skip] BTC | stratum2+tcp://mine.ocean.xyz:443 | pool=35.196.61.137 | duration=
+2026-05-12 16:32:26 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 5
+2026-05-12 16:32:26 [INFO] ============================================================
+2026-05-12 16:32:26 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:32:26 [INFO] Проверка доступности v2.stratum.braiins.com:3338...
+2026-05-12 16:32:26 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:32:28 [INFO] Прокси 'stratum2-proxy' запущен, PID=58332
+2026-05-12 16:32:28 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 16:32:28 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 16:32:30 [INFO] Майнер 'cpuminer' запущен, PID=58384
+2026-05-12 16:32:30 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3338 | pool=172.65.65.63 | duration=
+2026-05-12 16:32:30 [INFO] TCP-соединение: 10.33.51.21:49128 -> 172.65.65.63:3338
+2026-05-12 16:34:26 [INFO] Завершение процесса 'cpuminer' (PID=58384)...
+2026-05-12 16:34:26 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 16:34:26 [INFO] Завершение процесса 'stratum2-proxy' (PID=58332)...
+2026-05-12 16:34:26 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 16:34:26 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3338 | pool=172.65.65.63 | duration=120.0
+2026-05-12 16:34:26 [INFO] Cooldown 18 сек...
+2026-05-12 16:34:44 [INFO] ============================================================
+2026-05-12 16:34:44 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:34:44 [INFO] Проверка доступности v2.stratum.braiins.com:3333...
+2026-05-12 16:34:44 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:34:46 [INFO] Прокси 'stratum2-proxy' запущен, PID=58916
+2026-05-12 16:34:46 [INFO] Прокси 'stratum2-proxy' слушает 127.0.0.1:3333
+2026-05-12 16:34:46 [INFO] Запуск майнера 'cpuminer': /home/zhanibek/Downloads/Project/mining_stratum_v1-main/miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2 -a sha256d -o stratum+tcp://127.0.0.1:3333 -u lalsr.test_sv2 -p x
+2026-05-12 16:34:48 [INFO] Майнер 'cpuminer' запущен, PID=58975
+2026-05-12 16:34:48 [INFO] [Start] BTC | stratum2+tcp://v2.stratum.braiins.com:3333 | pool=172.65.65.63 | duration=
+2026-05-12 16:34:48 [INFO] TCP-соединение: 10.33.51.21:39238 -> 172.65.65.63:3333
+2026-05-12 16:36:44 [INFO] Завершение процесса 'cpuminer' (PID=58975)...
+2026-05-12 16:36:44 [INFO] Майнер 'cpuminer' остановлен.
+2026-05-12 16:36:44 [INFO] Завершение процесса 'stratum2-proxy' (PID=58916)...
+2026-05-12 16:36:44 [INFO] Прокси 'stratum2-proxy' остановлен.
+2026-05-12 16:36:44 [INFO] [Stop] BTC | stratum2+tcp://v2.stratum.braiins.com:3333 | pool=172.65.65.63 | duration=120.0
+2026-05-12 16:36:44 [INFO] Cooldown 18 сек...
+2026-05-12 16:37:02 [INFO] ============================================================
+2026-05-12 16:37:02 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:37:02 [INFO] Проверка доступности v2.stratum.braiins.com:4444...
+2026-05-12 16:37:02 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:37:04 [INFO] Прокси 'stratum2-proxy' запущен, PID=59269
+2026-05-12 16:37:06 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:37:06 [INFO] Завершение процесса 'stratum2-proxy' (PID=59269)...
+2026-05-12 16:37:06 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:4444 | pool=172.65.65.63 | duration=0
+2026-05-12 16:37:06 [INFO] ============================================================
+2026-05-12 16:37:06 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:37:06 [INFO] Проверка доступности v2.stratum.braiins.com:5555...
+2026-05-12 16:37:06 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:37:08 [INFO] Прокси 'stratum2-proxy' запущен, PID=59320
+2026-05-12 16:37:10 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:37:10 [INFO] Завершение процесса 'stratum2-proxy' (PID=59320)...
+2026-05-12 16:37:10 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:5555 | pool=172.65.65.63 | duration=0
+2026-05-12 16:37:10 [INFO] ============================================================
+2026-05-12 16:37:10 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:37:10 [INFO] Проверка доступности v2.stratum.braiins.com:6666...
+2026-05-12 16:37:10 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:37:12 [INFO] Прокси 'stratum2-proxy' запущен, PID=59365
+2026-05-12 16:37:14 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:37:14 [INFO] Завершение процесса 'stratum2-proxy' (PID=59365)...
+2026-05-12 16:37:14 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:6666 | pool=172.65.65.63 | duration=0
+2026-05-12 16:37:55 [INFO] Диспетчер запущен. Режим: once | Длительность сессии: 2 мин | Cooldown: 0 мин | Пулов: 3
+2026-05-12 16:37:55 [INFO] ============================================================
+2026-05-12 16:37:55 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:37:55 [INFO] Проверка доступности v2.stratum.braiins.com:4444...
+2026-05-12 16:37:56 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:37:58 [INFO] Прокси 'stratum2-proxy' запущен, PID=59496
+2026-05-12 16:38:00 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:38:00 [INFO] Завершение процесса 'stratum2-proxy' (PID=59496)...
+2026-05-12 16:38:00 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:4444 | pool=172.65.65.63 | duration=0
+2026-05-12 16:38:00 [INFO] ============================================================
+2026-05-12 16:38:00 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:38:00 [INFO] Проверка доступности v2.stratum.braiins.com:5555...
+2026-05-12 16:38:00 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:38:02 [INFO] Прокси 'stratum2-proxy' запущен, PID=59610
+2026-05-12 16:38:04 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:38:04 [INFO] Завершение процесса 'stratum2-proxy' (PID=59610)...
+2026-05-12 16:38:04 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:5555 | pool=172.65.65.63 | duration=0
+2026-05-12 16:38:04 [INFO] ============================================================
+2026-05-12 16:38:04 [INFO] Сессия: Stratum_V2_Braiins_BTC_HighDiff | Монета: BTC | Майнер: cpuminer
+2026-05-12 16:38:04 [INFO] Проверка доступности v2.stratum.braiins.com:6666...
+2026-05-12 16:38:04 [INFO] Запуск прокси 'stratum2-proxy': ./stratum2-proxy -c proxy-config.toml
+2026-05-12 16:38:06 [INFO] Прокси 'stratum2-proxy' запущен, PID=59654
+2026-05-12 16:38:08 [CRITICAL] Прокси 'stratum2-proxy' завершился до готовности, code=0.
+2026-05-12 16:38:08 [INFO] Завершение процесса 'stratum2-proxy' (PID=59654)...
+2026-05-12 16:38:08 [INFO] [Error] BTC | stratum2+tcp://v2.stratum.braiins.com:6666 | pool=172.65.65.63 | duration=0

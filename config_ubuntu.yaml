@@ -5,7 +5,7 @@
 dispatcher:
 
   mining_duration: 2
-  cooldown_period: 0.5
+  cooldown_period: 0.3
   loop: false
   log_format: csv
   report_file: mining_report_{date}.csv
@@ -150,88 +150,117 @@ pools:
   #   password: "x"
   #   miner: xmrig
 
-# # =================================================================
-#   # 1. КЛАССИЧЕСКИЙ TCP-ТРАФИК (БАЗОВЫЕ СИГНАТУРЫ)
-#   # =================================================================
+# =================================================================
+  # 1. КЛАССИЧЕСКИЙ TCP-ТРАФИК (БАЗОВЫЕ СИГНАТУРЫ)
+  # =================================================================
   
-#   # Эталонный RandomX (CPU). Крупнейший пул SupportXMR.
-#   - name: Stratum_XMR_SupportXMR_TCP
-#     coin: XMR
-#     url: "stratum+tcp://pool.supportxmr.com:3333"
-#     wallet: "49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr_3333"
-#     password: "x"
-#     miner: xmrig
+  # # Эталонный RandomX (CPU). Крупнейший пул SupportXMR.
+  # - name: Stratum_XMR_SupportXMR_TCP
+  #   coin: XMR
+  #   url: "stratum+tcp://pool.supportxmr.com:3333"
+  #   wallet: "49dUaimPFg4SKffXAy4o1teyLnTgn4HRT8HEfwAd9nKK6BKywameURnEP8HackDtELYFK3Jn72c47QhZ4e4HKZFQLA3v8g2.test_xmr_3333"
+  #   password: "x"
+  #   miner: xmrig
 
-#   # Эталонный KawPow (GPU). Требует интенсивного обмена данными.
-#   - name: Stratum_RVN_2Miners_TCP
-#     coin: RVN
-#     url: "stratum+tcp://rvn.2miners.com:6060"
-#     wallet: "RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn_6060"
-#     password: "x"
-#     miner: trex
+  # # Эталонный KawPow (GPU). Требует интенсивного обмена данными.
+  # - name: Stratum_RVN_2Miners_TCP
+  #   coin: RVN
+  #   url: "stratum+tcp://rvn.2miners.com:6060"
+  #   wallet: "RKaAvPV6tSw56XhwZmyiBbYjeKt7G3c7Yc.test_rvn_6060"
+  #   password: "x"
+  #   miner: trex
 
-#   # =================================================================
-#   # 2. МАСКИРОВКА ПОД HTTP (ПОРТ 80) - БЕЗ ШИФРОВАНИЯ
-#   # =================================================================
+  # =================================================================
+  # 2. МАСКИРОВКА ПОД HTTP (ПОРТ 80) - БЕЗ ШИФРОВАНИЯ
+  # =================================================================
   
-#   # NiceHash RandomX на порту 80. Майнит XMR, но использует BTC кошелек.
-#   # Есть только соединение , самого майнера не будет
-#   - name: Stratum_BTC_Nicehash_Port80
-#     coin: XMR 
-#     url: "stratum+tcp://randomxmonero.auto.nicehash.com:80"
-#     wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh_80"
-#     password: "x"
-#     miner: xmrig
+  # # NiceHash RandomX на порту 80. Майнит XMR, но использует BTC кошелек.
+  # # Есть только соединение , самого майнера не будет
+  # - name: Stratum_BTC_Nicehash_Port80
+  #   coin: XMR 
+  #   url: "stratum+tcp://randomxmonero.auto.nicehash.com:80"
+  #   wallet: "33hGFJZQ1yQBBtXPRD1a8m422T2Aun3Rvy.test_nh_80"
+  #   password: "x"
+  #   miner: xmrig
 
 
-#   # =================================================================
-#   # 3. ШИФРОВАННЫЙ ТРАФИК (SSL/TLS) - ПРОВЕРКА DPI
-#   # =================================================================
+  # =================================================================
+  # 3. ШИФРОВАННЫЙ ТРАФИК (SSL/TLS) - ПРОВЕРКА DPI
+  # =================================================================
   
-#   # Строгий SSL от 2Miners. Порт 11010 выделен специально для TLS.
-#   - name: Stratum_ETC_2Miners_SSL
-#     coin: ETC
-#     url: "stratum+ssl://etc.2miners.com:11010"
-#     wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl"
-#     password: "x"
-#     miner: lolminer
+  # Строгий SSL от 2Miners. Порт 11010 выделен специально для TLS.
+  # - name: Stratum_ETC_2Miners_SSL
+  #   coin: ETC
+  #   url: "stratum+ssl://etc.2miners.com:11010"
+  #   wallet: "0x872587e903c2c57c9509d07ad91e34c2506128aa.test_ssl"
+  #   password: "x"
+  #   miner: lolminer
 
-#   # =================================================================
-#   # 4. СПЕЦИФИЧНЫЕ ПАТТЕРНЫ (ВЫСОКАЯ ЧАСТОТА И ДУАЛ-МАЙНИНГ)
-#   # =================================================================
+  # =================================================================
+  # 4. СПЕЦИФИЧНЫЕ ПАТТЕРНЫ (ВЫСОКАЯ ЧАСТОТА И ДУАЛ-МАЙНИНГ)
+  # =================================================================
   
-#   - name: Stratum_Dual_K1Pool_ETC_ZIL
-#     coin: ETC
-#     url: "stratum+tcp://eu.etc.k1pool.com:3821"
-#     wallet: "KrcwTAKUocWPopbeBHrC2QN3AmMHVNqUh53.test_dual_k1_3821"
-#     password: "x"
-#     miner: lolminer
+  # - name: Stratum_Dual_K1Pool_ETC_ZIL
+  #   coin: ETC
+  #   url: "stratum+tcp://eu.etc.k1pool.com:3821"
+  #   wallet: "KrcwTAKUocWPopbeBHrC2QN3AmMHVNqUh53.test_dual_k1_3821"
+  #   password: "x"
+  #   miner: lolminer
 
 
-#   # Alephium на HeroMiners. Блоки находятся каждую секунду = огромный спам пакетами.
-#   - name: Stratum_ALPH_WoolyPooly_Spam
-#     coin: ALPH
-#     url: "stratum+tcp://pool.eu.woolypooly.com:3106"
-#     wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106"
-#     password: "x"
-#     miner: lolminer
+  # Alephium на HeroMiners. Блоки находятся каждую секунду = огромный спам пакетами.
+  # - name: Stratum_ALPH_WoolyPooly_Spam
+  #   coin: ALPH
+  #   url: "stratum+tcp://pool.eu.woolypooly.com:3106"
+  #   wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_3106"
+  #   password: "x"
+  #   miner: lolminer
 
-#   - name: Stratum_ALPH_Kryptex_Spam
-#     coin: ALPH
-#     url: "stratum+tcp://alph.kryptex.network:7777"
-#     wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777"
-#     password: "x"
-#     miner: lolminer
+  # - name: Stratum_ALPH_Kryptex_Spam
+  #   coin: ALPH
+  #   url: "stratum+tcp://alph.kryptex.network:7777"
+  #   wallet: "17RWe8uV7b5drt4mUrtS7iKbd1E8v8Y3kXjH5DqBWeXoE.test_alph_7777"
+  #   password: "x"
+  #   miner: lolminer
     # =================================================================
   # НАСТОЯЩИЙ STRATUM V2 (БИНАРНЫЙ ПРОТОКОЛ)
   # =================================================================
   
   # Braiins Pool (Создатели стандарта Stratum V2). Главный сервер.
-  - name: Stratum_V2_Braiins_BTC
-    coin: BTC
-    protocol: stratum_v2
-    url: "stratum2+tcp://v2.stratum.braiins.com:3336"
-    wallet: "lalsr.test_sv2"
-    password: "x"
-    miner: cpuminer
+  # - name: Stratum_V2_Braiins_BTC
+  #   coin: BTC
+  #   protocol: stratum_v2
+  #   url: "stratum2+tcp://v2.stratum.braiins.com:3336"
+  #   wallet: "lalsr.test_sv2"
+  #   password: "x"
+  #   miner: cpuminer
+
+
+  # - name: "Stratum_V2_Braiins_BTC_443"
+  #   coin: "BTC"
+  #   url: "stratum2+tcp://v2.stratum.braiins.com:443"
+  #   wallet: "lalsr.test_sv2" 
+  #   password: "x"
+  #   miner: "cpuminer"
+  #   protocol: "stratum_v2"
+
+  # - name: "Stratum_V2_Braiins_BTC_HighDiff"
+  #   coin: "BTC"
+  #   url: "stratum2+tcp://v2.stratum.braiins.com:3338"
+  #   wallet: "lalsr.test_sv2"
+  #   password: "x"
+  #   miner: "cpuminer"
+  #   protocol: "stratum_v2"
+
+
+  # - name: "Stratum_V2_Braiins_BTC_HighDiff"
+  #   coin: "BTC"
+  #   url: "stratum2+tcp://v2.stratum.braiins.com:3333"
+  #   wallet: "lalsr.test_sv2"
+  #   password: "x"
+  #   miner: "cpuminer"
+  #   protocol: "stratum_v2"
+
+
+
 

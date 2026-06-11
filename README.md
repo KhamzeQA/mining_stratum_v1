@@ -5,7 +5,9 @@
 ## Возможности
 
 - Ротация по пулам с параметрами `mining_duration` и `cooldown_period`.
-- Поддержка нескольких майнеров: T-Rex, GMiner, lolMiner, SRBMiner, XMRig.
+- Поддержка нескольких майнеров: T-Rex, GMiner, lolMiner, SRBMiner, XMRig, cpuminer.
+- Поддержка протоколов пула через поле `protocol`: `stratum_v1` (по умолчанию) и `stratum_v2`.
+- Для `stratum_v2` — запуск локального translation proxy (`stratum2-proxy`) и маршрутизация майнера на `127.0.0.1:3333`.
 - Проверка доступности пула перед запуском сессии.
 - Мягкая/жесткая остановка процессов (`terminate` -> `kill` при таймауте).
 - Логирование событий в CSV или JSON (`Start`, `Stop`, `Error`, `Skip`).
@@ -54,6 +56,39 @@ python dispatcher.py --config config.yaml --once
 # Проверка без реального запуска майнеров
 python dispatcher.py --config config.yaml --dry-run --once
 ```
+
+## Stratum V2 (через proxy)
+
+Для V2-сессий диспетчер использует `stratum2-proxy` и автоматически выполняет цепочку:
+
+1. Генерирует `proxy-config.toml` в корне проекта.
+2. Запускает proxy командой `./stratum2-proxy -c proxy-config.toml`.
+3. Направляет майнер на локальный endpoint `stratum+tcp://127.0.0.1:3333`.
+
+Минимальный пример пула для V2:
+
+```yaml
+- name: Stratum_V2_Braiins_BTC
+  coin: BTC
+  protocol: stratum_v2
+  url: "stratum2+tcp://v2.stratum.braiins.com:3336"
+  wallet: "your_wallet.worker"
+  password: "x"
+  miner: cpuminer
+```
+
+Пример майнера для SHA-256 (`config_ubuntu.yaml`):
+
+```yaml
+cpuminer:
+  executable: "miners_linux/cpuminer/cpuminer-opt-kudaraidee/binaries/cpuminer-sse2"
+  algo_map:
+    BTC: "sha256d"
+```
+
+Важно:
+- `stratum2-proxy` должен лежать в корне проекта и быть исполняемым.
+- Если proxy завершается на старте, причина пишется в лог (`CRITICAL`) с фрагментом `stderr`.
 
 ## Формат отчета
 
